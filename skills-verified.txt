@@ -12,16 +12,30 @@ code-reviewer  e68307ffcb25dcda  SAFE  scan  SkillSpector static scan
 design  0d80e599ac3f42e1  CAUTION  review  Image scripts read GEMINI/ATLASCLOUD/MUAPI keys from env or ~/.claude/.env and send each only to its own API
 design-system  5efa7bad5bafdd55  CAUTION  scan  SkillSpector static scan
 design-taste-frontend  1d4ff01c096e6051  CAUTION  review  Same content as taste-skill: headless Chrome screenshot scripts, no external transmission
+diagnosing-superpowers  7f07b04162a36ae5  CAUTION  scan  SkillSpector static scan
+dispatching-parallel-agents  62cea6b4ab440a6c  SAFE  scan  SkillSpector static scan
+do  90069bca76aecc23  SAFE  scan  SkillSpector static scan
 docs-writer  6da99668ee679294  SAFE  scan  SkillSpector static scan
 executing-plans  068e46aab72f8998  CAUTION  scan  SkillSpector static scan
+find-skills  c592e686145425c6  SAFE  scan  SkillSpector static scan
+finishing-a-development-branch  1ac29db88a574e47  SAFE  scan  SkillSpector static scan
 forms-inputs-checkout  4f728532721d6682  SAFE  scan  SkillSpector static scan
 frontend-agent-skills  49987aa2cb3a5ed1  SAFE  scan  SkillSpector static scan
+handoff  a26d8b103b27550f  SAFE  scan  SkillSpector static scan
+how-it-works  b9c99e2fbea94785  SAFE  scan  SkillSpector static scan
 human-writing-standard  470ab4d4238cc098  SAFE  scan  SkillSpector static scan
+impeccable  f35ffcbe05444108  CAUTION  review  Reviewed with skill-inspector: HIGH findings are false positives; localhost-only browser helper; launcher downloads a checksum-verified GitHub release binary (not reviewable); npx not pinned.
 information-architecture-navigation  5ded0e8d80350a67  SAFE  scan  SkillSpector static scan
 interaction-patterns-components  98dd5b2618545f9b  SAFE  scan  SkillSpector static scan
+knowledge-agent  5e6c6644ca9b8745  SAFE  scan  SkillSpector static scan
+make-plan  b857238a71becb79  SAFE  scan  SkillSpector static scan
+mem-search  01016af8258eabf7  SAFE  scan  SkillSpector static scan
 pr-creator  4d7555781bbde772  SAFE  scan  SkillSpector static scan
+receiving-code-review  a2e9c70c0f2630d5  SAFE  scan  SkillSpector static scan
+requesting-code-review  f0e51793c1ca19a9  SAFE  scan  SkillSpector static scan
 review-duplication  75d29278a977389a  SAFE  scan  SkillSpector static scan
-skill-inspector  dcc9a17c9913b64c  SAFE  scan  SkillSpector static scan
+skill-inspector  f3d4a8ed777e9b26  CAUTION  scan  SkillSpector static scan
+smart-explore  e59189fe3d06ae4b  CAUTION  scan  SkillSpector static scan
 spec-kit  e77ca7da51c39b53  SAFE  scan  SkillSpector static scan
 speckit-analyze  78498e6f7d38021f  SAFE  scan  SkillSpector static scan
 speckit-checklist  d485b93417c42b69  SAFE  scan  SkillSpector static scan
@@ -35,12 +49,16 @@ speckit-tasks  0fb683764d678144  SAFE  scan  SkillSpector static scan
 string-reviewer  45639c929b0704dc  SAFE  scan  SkillSpector static scan
 subagent-driven-development  0f1a77c882e3cae6  CAUTION  scan  SkillSpector static scan
 systematic-debugging  04b984f3b53382ee  APPROVE  review  Docs only. Keychain/printenv lines are a debugging example; no scripts that act
+task-observer  9ebac0e08c7197ab  CAUTION  review  Reviewed with skill-inspector: no network; env hits are in a test validator; crontab/launchctl are read-only checks; writes logs and may offer scheduler/hook, user must decline or accept.
 taste-skill  90517c0237c147d0  CAUTION  review  Node scripts launch headless Chrome on 127.0.0.1 for screenshots/perf; flagged HTML comments are asset docs
 test-driven-development  95c46909a4d6a6e9  SAFE  scan  SkillSpector static scan
+timeline-report  43d8ddd622d4c065  SAFE  scan  SkillSpector static scan
 ui-ux-pro-max  ac5e90c15aeef7d8  CAUTION  review  Design data CSVs plus a font-catalog refresh script that needs GOOGLE_FONTS_API_KEY; hits are CSV text
 ui-visual-composition  1be8596d7db53f8f  SAFE  scan  SkillSpector static scan
+using-git-worktrees  4bdf014c762f50bf  SAFE  scan  SkillSpector static scan
 using-superpowers  2721b676d8f22ba6  CAUTION  scan  SkillSpector static scan
 ux-usability-foundations  34c40a2c90706ce4  SAFE  scan  SkillSpector static scan
 ux-writing-content-design  27c5c64c4dfad139  CAUTION  scan  SkillSpector static scan
 verification-before-completion  2e5c5f8225aa6e3e  SAFE  scan  SkillSpector static scan
 writing-plans  1a3821c7a1e2616f  SAFE  scan  SkillSpector static scan
+writing-skills  29a46d2ebb847130  APPROVE  review  Reviewed with skill-inspector: all HIGH findings are false positives (phrase matches in docs); no scripts, network or execution.
