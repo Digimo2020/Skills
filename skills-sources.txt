@@ -27,3 +27,39 @@ NVIDIA/SkillSpector             skills/skill-inspector
 # Cloudflare
 
 # OpenAI (Figma): governed by the Figma Developer Terms, not an open-source license
+
+# Find Skills (Vercel): search and install skills from the open skills ecosystem
+vercel-labs/skills              skills/find-skills
+
+# Superpowers (Jesse Vincent): engineering discipline
+obra/superpowers                skills/brainstorming
+obra/superpowers                skills/diagnosing-superpowers
+obra/superpowers                skills/dispatching-parallel-agents
+obra/superpowers                skills/executing-plans
+obra/superpowers                skills/finishing-a-development-branch
+obra/superpowers                skills/receiving-code-review
+obra/superpowers                skills/requesting-code-review
+obra/superpowers                skills/subagent-driven-development
+obra/superpowers                skills/systematic-debugging
+obra/superpowers                skills/test-driven-development
+obra/superpowers                skills/using-git-worktrees
+obra/superpowers                skills/using-superpowers
+obra/superpowers                skills/verification-before-completion
+obra/superpowers                skills/writing-plans
+obra/superpowers                skills/writing-skills
+
+# Claude Mem: memory skills (need the claude-mem plugin: npx claude-mem install)
+thedotmack/claude-mem           plugin/skills/mem-search
+thedotmack/claude-mem           plugin/skills/smart-explore
+thedotmack/claude-mem           plugin/skills/make-plan
+thedotmack/claude-mem           plugin/skills/do
+thedotmack/claude-mem           plugin/skills/handoff
+thedotmack/claude-mem           plugin/skills/how-it-works
+thedotmack/claude-mem           plugin/skills/timeline-report
+thedotmack/claude-mem           plugin/skills/knowledge-agent
+
+# Impeccable (Paul Bakaus): frontend design and audit
+pbakaus/impeccable              .claude/skills/impeccable
+
+# Task Observer (rebelytics): turns session corrections into skill updates
+rebelytics/one-skill-to-rule-them-all  skills/task-observer

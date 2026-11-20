@@ -139,3 +139,11 @@ Whenever you build any app, feature, or software:
 4. **Superpowers + Gemini CLI**: `test-driven-development` -> strict typing & implementation
 5. **Agentation**: Mount `<Agentation />` toolbar to visually click & select any part of the app
 6. **Verification & Review**: Complete journey testing -> `verification-before-completion` -> `review-duplication` -> `code-reviewer` -> `pr-creator`
+
+---
+
+## 10. Memory, Skill Discovery & Design Audit
+- **Find skills**: When a task needs something no installed skill covers, use `find-skills` before building it from scratch.
+- **Design audit**: Before calling any UI work done, run `impeccable` (for example `/impeccable audit`, then `/impeccable polish`).
+- **Memory**: If the claude-mem plugin is installed, use `mem-search` before redoing past work, and `handoff` at the end of long sessions.
+- **Learn from corrections**: `task-observer` turns the user's corrections and repeated workflows into small skill updates. Show the user each proposed update before applying it.

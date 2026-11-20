@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="How it works: get the repo, security check, install into your AI tools, use the skills">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="240" rx="24" fill="#f8fafc"/>
+  <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+    <g transform="translate(40 50)">
+      <rect width="240" height="140" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+      <circle cx="40" cy="40" r="20" fill="#e0f2fe"/><text x="40" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#0284c7">1</text>
+      <text x="24" y="92" font-size="22" font-weight="700" fill="#0f172a">Get the repo</text>
+      <text x="24" y="120" font-size="16" fill="#475569">clone or pull ~/Skills</text>
+    </g>
+    <g transform="translate(330 50)">
+      <rect width="240" height="140" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+      <circle cx="40" cy="40" r="20" fill="#dcfce7"/><text x="40" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#16a34a">2</text>
+      <text x="24" y="92" font-size="22" font-weight="700" fill="#0f172a">Security check</text>
+      <text x="24" y="120" font-size="16" fill="#475569">SkillSpector scans each skill</text>
+    </g>
+    <g transform="translate(620 50)">
+      <rect width="240" height="140" rx="16" fill="#fff" stroke="#e2e8f0" stroke-width="2"/>
+      <circle cx="40" cy="40" r="20" fill="#ede9fe"/><text x="40" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#7c3aed">3</text>
+      <text x="24" y="92" font-size="22" font-weight="700" fill="#0f172a">Install</text>
+      <text x="24" y="120" font-size="16" fill="#475569">Claude, Codex, Gemini</text>
+    </g>
+    <g transform="translate(910 50)">
+      <rect width="250" height="140" rx="16" fill="#0f172a"/>
+      <circle cx="40" cy="40" r="20" fill="#1e293b"/><text x="40" y="47" text-anchor="middle" font-size="18" font-weight="700" fill="#fbbf24">4</text>
+      <text x="24" y="92" font-size="22" font-weight="700" fill="#f8fafc">Use them</text>
+      <text x="24" y="120" font-size="16" fill="#cbd5e1">ask, or type /skill-name</text>
+    </g>
+    <g stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M286 120H322"/><path d="M576 120H612"/><path d="M866 120H902"/>
+    </g>
+  </g>
+</svg>

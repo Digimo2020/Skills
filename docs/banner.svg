@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Digimo Skills: 59 agent skills, one prompt, security-checked">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#334155" stroke-width="1">
+    <path d="M0 80H1200M0 160H1200M0 240H1200"/>
+    <path d="M200 0V320M400 0V320M600 0V320M800 0V320M1000 0V320"/>
+  </g>
+  <rect x="72" y="72" width="64" height="8" rx="4" fill="url(#accent)"/>
+  <text x="72" y="150" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#f8fafc">Digimo Skills</text>
+  <text x="72" y="200" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#cbd5e1">Agent skills for coding, design, planning and memory.</text>
+  <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600">
+    <rect x="72" y="232" width="150" height="44" rx="22" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8"/>
+    <text x="147" y="261" text-anchor="middle" fill="#7dd3fc">59 skills</text>
+    <rect x="238" y="232" width="150" height="44" rx="22" fill="#8b5cf6" fill-opacity="0.15" stroke="#a78bfa"/>
+    <text x="313" y="261" text-anchor="middle" fill="#c4b5fd">1 prompt</text>
+    <rect x="404" y="232" width="230" height="44" rx="22" fill="#10b981" fill-opacity="0.15" stroke="#34d399"/>
+    <text x="519" y="261" text-anchor="middle" fill="#6ee7b7">security-checked</text>
+  </g>
+  <g transform="translate(860 60)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">
+    <rect width="280" height="200" rx="14" fill="#020617" stroke="#334155"/>
+    <circle cx="22" cy="22" r="6" fill="#f87171"/><circle cx="42" cy="22" r="6" fill="#fbbf24"/><circle cx="62" cy="22" r="6" fill="#34d399"/>
+    <text x="20" y="70" fill="#94a3b8">$ skills.sh update</text>
+    <text x="20" y="102" fill="#34d399">✔ brainstorming</text>
+    <text x="20" y="128" fill="#34d399">✔ impeccable</text>
+    <text x="20" y="154" fill="#34d399">✔ mem-search</text>
+    <text x="20" y="180" fill="#e2e8f0">59 skills installed</text>
+  </g>
+</svg>
