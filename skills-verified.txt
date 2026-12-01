@@ -34,6 +34,7 @@ pr-creator  4d7555781bbde772  SAFE  scan  SkillSpector static scan
 receiving-code-review  a2e9c70c0f2630d5  SAFE  scan  SkillSpector static scan
 requesting-code-review  f0e51793c1ca19a9  SAFE  scan  SkillSpector static scan
 review-duplication  75d29278a977389a  SAFE  scan  SkillSpector static scan
+scroll-world  13a381e274aae9ac  CAUTION  review  Instructions plus local helpers; drives paid Monid/Higgsfield (optional Codex) after showing a budget, uploads only generated stills to Monid temp storage; no secrets read, no exfiltration
 skill-inspector  f3d4a8ed777e9b26  CAUTION  scan  SkillSpector static scan
 smart-explore  e59189fe3d06ae4b  CAUTION  scan  SkillSpector static scan
 spec-kit  e77ca7da51c39b53  SAFE  scan  SkillSpector static scan

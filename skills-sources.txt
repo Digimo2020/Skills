@@ -63,3 +63,6 @@ pbakaus/impeccable              .claude/skills/impeccable
 
 # Task Observer (rebelytics): turns session corrections into skill updates
 rebelytics/one-skill-to-rule-them-all  skills/task-observer
+
+# Scroll-scrubbed "fly through the world" landing pages (oso95, MIT)
+oso95/scroll-world              skills/scroll-world

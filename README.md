@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 59 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 60 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-59 skills for AI coding agents. They help with planning, coding, design, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+60 skills for AI coding agents. They help with planning, coding, design, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
 **Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
@@ -67,7 +67,7 @@ Restart your AI tool after setup so it loads the new skills.
 ## Skills
 
 <p align="center">
-  <img src="docs/skill-groups.svg" alt="11 skill groups with 59 skills" width="100%">
+  <img src="docs/skill-groups.svg" alt="12 skill groups with 60 skills" width="100%">
 </p>
 
 ### Superpowers (15)
@@ -192,6 +192,13 @@ From [pbakaus/impeccable](https://github.com/pbakaus/impeccable).
 | Skill | What it does |
 |---|---|
 | `human-writing-standard` | Makes writing sound natural and human |
+
+### Scroll World (1)
+From [oso95/scroll-world](https://github.com/oso95/scroll-world).
+
+| Skill | What it does |
+|---|---|
+| `scroll-world` | Builds a homepage where scrolling flies a camera through scenes. Uses paid AI video (Monid, Higgsfield) |
 
 ---
 
