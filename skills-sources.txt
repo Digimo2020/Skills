@@ -10,6 +10,8 @@
 # Neon (Lakebase Postgres)
 
 # Supabase (all skills)
+supabase/agent-skills           skills/supabase
+supabase/agent-skills           skills/supabase-postgres-best-practices
 
 # Vercel
 

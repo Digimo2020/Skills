@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 60 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 62 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-60 skills for AI coding agents. They help with planning, coding, design, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+62 skills for AI coding agents. They help with planning, coding, design, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
 **Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
@@ -67,7 +67,7 @@ Restart your AI tool after setup so it loads the new skills.
 ## Skills
 
 <p align="center">
-  <img src="docs/skill-groups.svg" alt="12 skill groups with 60 skills" width="100%">
+  <img src="docs/skill-groups.svg" alt="13 skill groups with 62 skills" width="100%">
 </p>
 
 ### Superpowers (15)
@@ -199,6 +199,14 @@ From [oso95/scroll-world](https://github.com/oso95/scroll-world).
 | Skill | What it does |
 |---|---|
 | `scroll-world` | Builds a homepage where scrolling flies a camera through scenes. Uses paid AI video (Monid, Higgsfield) |
+
+### Supabase (2)
+From [supabase/agent-skills](https://github.com/supabase/agent-skills).
+
+| Skill | What it does |
+|---|---|
+| `supabase` | Works with Supabase the current way: database, auth, storage, CLI and MCP, with a security checklist |
+| `supabase-postgres-best-practices` | Postgres rules for tables, migrations, row security, indexes and slow queries |
 
 ---
 

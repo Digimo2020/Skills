@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Digimo Skills: 60 agent skills, one prompt, security-checked">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Digimo Skills: 62 agent skills, one prompt, security-checked">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0f172a"/>
@@ -19,7 +19,7 @@
   <text x="72" y="200" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#cbd5e1">Agent skills for coding, design, planning and memory.</text>
   <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600">
     <rect x="72" y="232" width="150" height="44" rx="22" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8"/>
-    <text x="147" y="261" text-anchor="middle" fill="#7dd3fc">60 skills</text>
+    <text x="147" y="261" text-anchor="middle" fill="#7dd3fc">62 skills</text>
     <rect x="238" y="232" width="150" height="44" rx="22" fill="#8b5cf6" fill-opacity="0.15" stroke="#a78bfa"/>
     <text x="313" y="261" text-anchor="middle" fill="#c4b5fd">1 prompt</text>
     <rect x="404" y="232" width="230" height="44" rx="22" fill="#10b981" fill-opacity="0.15" stroke="#34d399"/>
@@ -32,6 +32,6 @@
     <text x="20" y="102" fill="#34d399">✔ brainstorming</text>
     <text x="20" y="128" fill="#34d399">✔ impeccable</text>
     <text x="20" y="154" fill="#34d399">✔ mem-search</text>
-    <text x="20" y="180" fill="#e2e8f0">60 skills installed</text>
+    <text x="20" y="180" fill="#e2e8f0">62 skills installed</text>
   </g>
 </svg>

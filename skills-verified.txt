@@ -49,6 +49,8 @@ speckit-specify  4eaa52b448873ddf  SAFE  scan  SkillSpector static scan
 speckit-tasks  0fb683764d678144  SAFE  scan  SkillSpector static scan
 string-reviewer  45639c929b0704dc  SAFE  scan  SkillSpector static scan
 subagent-driven-development  0f1a77c882e3cae6  CAUTION  scan  SkillSpector static scan
+supabase  e559feec767b6b2e  APPROVE  review  Text-only skill from Supabase (MIT); flags are security advice about access tokens and a .mcp.json troubleshooting step; feedback issue only after user permission
+supabase-postgres-best-practices  35fc91b01a833965  SAFE  scan  SkillSpector static scan
 systematic-debugging  04b984f3b53382ee  APPROVE  review  Docs only. Keychain/printenv lines are a debugging example; no scripts that act
 task-observer  9ebac0e08c7197ab  CAUTION  review  Reviewed with skill-inspector: no network; env hits are in a test validator; crontab/launchctl are read-only checks; writes logs and may offer scheduler/hook, user must decline or accept.
 taste-skill  90517c0237c147d0  CAUTION  review  Node scripts launch headless Chrome on 127.0.0.1 for screenshots/perf; flagged HTML comments are asset docs
