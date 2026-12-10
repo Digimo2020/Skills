@@ -56,6 +56,7 @@ drawing-quantity-extract  1c7326a5c2389687  SAFE  scan  SkillSpector static scan
 environment-art  8c75f3bbe2b9feca  SAFE  scan  SkillSpector static scan
 epd-compare  565c47cdddaf74a1  SAFE  scan  SkillSpector static scan
 executing-plans  068e46aab72f8998  CAUTION  scan  SkillSpector static scan
+fancy-yard-landscaper  91370101e10d0ecb  APPROVE  review  Reviewed: only CRITICAL finding is the word hemlock (Canadian hemlock tree in a planting list); markdown only, no scripts or network. Approved by Fahim 10 Dec 2026.
 ffe-spec-book  b4216907469244ef  SAFE  scan  SkillSpector static scan
 find-skills  c592e686145425c6  SAFE  scan  SkillSpector static scan
 finishing-a-development-branch  1ac29db88a574e47  SAFE  scan  SkillSpector static scan
@@ -154,6 +155,7 @@ ue5-interactive-archviz-app  7cf453b9c1ff748c  CAUTION  scan  SkillSpector stati
 ue5-mcp  1bb6e530b028f5a1  SAFE  scan  SkillSpector static scan
 ui-ux-pro-max  ac5e90c15aeef7d8  CAUTION  review  Design data CSVs plus a font-catalog refresh script that needs GOOGLE_FONTS_API_KEY; hits are CSV text
 ui-visual-composition  1be8596d7db53f8f  SAFE  scan  SkillSpector static scan
+unreal-5-9  21a28de9edb1a984  CAUTION  review  Reviewed: uemcp.py posts only to the local editor MCP URL (UE_MCP_URL, default 127.0.0.1:8000); ue_relaunch.sh rm -rf limited to the project's Saved/Autosaves and Binaries/Mac (macOS). Approved by Fahim 10 Dec 2026.
 unreal-archviz-skill-map  82ab72be73d99006  SAFE  scan  SkillSpector static scan
 unreal-behavior-trees  e6ca6decdc0e96ea  SAFE  scan  SkillSpector static scan
 unreal-blueprints  bc35c4501e59fa85  SAFE  scan  SkillSpector static scan
