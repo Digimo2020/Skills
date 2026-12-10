@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 144 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 171 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-144 skills for AI coding agents. They help with planning, coding, design, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+171 skills for AI coding agents. They help with planning, coding, design, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), interactive archviz (Unreal, web, Google Maps), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
-**Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
+**Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Interactive Archviz](#interactive-archviz-unreal-web-interiors--maps-26) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
 ---
 
@@ -231,6 +231,93 @@ From `AlpacaLabsLLC/skills-for-architects`, `zsenarchitect/archi-magic`, `ProfRi
 | `nonica-revit-mcp`, `revit-auto-dimension`, `revit-batch-material`, `revit-curtain-wall`, `revit-detect-clashes`, `revit-dwg-beam-import`, `revit-dwg-column-import`, `revit-element-coloring`, `revit-element-query`, `revit-facade-generation`, `revit-finish-schedule-governance`, `revit-ifc-structural-sync`, `revit-scale-drafting-width`, `revit-set-project-units`, `revit-unjoin-geometry` | Revit MCP BIM modeling, DWG/IFC structural sync, clashes, and finishes |
 | `rhino-agent-team`, `rhino-batch-image-export`, `rhino-bom`, `rhino-setup` | Rhino 9 multi-agent modeling, BOM takeoffs, and image exports |
 | `cad-skill`, `drawing-quantity-extract`, `epd-compare`, `ffe-spec-book`, `lighting-report-extract`, `occupancy-calculator`, `product-cut-sheet`, `studio` | Parametric 3D printing/CAD, quantity takeoffs, FF&E spec books, and compliance |
+
+### Interactive Archviz: Unreal, Web, Interiors & Maps (26)
+Added 10 Dec 2026 for interactive real-estate and archviz apps (UE5 sales apps, browser unit selectors, walkthroughs). Each copied skill keeps its licence file (`LICENSE`, plus `NOTICE` for Apache) inside its folder.
+
+**Fahim's own skills** (written in Claude, no third-party licence):
+
+| Skill | What it does |
+|---|---|
+| `ue5-interactive-archviz-app` | Builds the interactive layer of a UE5 sales app: node tree, POI slots, unit data, dollhouse floors, unit selector, touch UI, cameras, packaging, Pixel Streaming |
+| `web-3d-interactive-archviz` | The same kind of unit selector in the browser with three.js or React Three Fiber, without Unreal or Pixel Streaming |
+| `interior-design-archviz` | Design judgement for any 3D interior: layout, furniture scale and clearances, light levels and colour temperature, materials, render composition |
+| `unreal-archviz-skill-map` | Picks which installed Unreal skills to load for a task, so overlapping ones don't compete |
+| `plot-map-to-3d-cad` | Turns a Google Maps location or plot coordinates into site notes and CAD/3D specs. This copy includes the new "Google Maps Platform data for site work" section |
+
+**Copied from licensed GitHub repos:**
+
+| Skill | What it does | Source | Licence |
+|---|---|---|---|
+| `threejs-animation`, `threejs-asset-pipeline`, `threejs-fundamentals`, `threejs-interaction`, `threejs-loaders`, `threejs-performance`, `threejs-postprocessing`, `threejs-react-three-fiber`, `threejs-shaders` | Current three.js r186 / R3F 9 API: scenes, loaders, interaction, post-processing, shaders, performance | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) | MIT |
+| `unreal-5-9` | Field lessons for driving UE 5.9 over Unreal MCP: editor Python, captures, packaging, web builds. Scripts talk only to the local editor (127.0.0.1:8000); `ue_relaunch.sh` is macOS-only and deletes the project's `Saved/Autosaves` and `Binaries/Mac` | [chongdashu/unreal-5.9-skill](https://github.com/chongdashu/unreal-5.9-skill) | MIT |
+| `ue5-mcp` | Engine gotchas and crash patterns for UE 5.7 / 5.8 over any MCP server. Use `unreal-5-9` instead on 5.9 | [ibrews/ue5-mcp](https://github.com/ibrews/ue5-mcp) | MIT |
+| `unreal-blueprints`, `unreal-cpp-gameplay`, `unreal-enhanced-input`, `unreal-behavior-trees`, `unreal-niagara`, `unreal-packaging` | Beginner-level Unreal overviews (UE 5.8) | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Apache 2.0 |
+| `interior-design-expert`, `fancy-yard-landscaper`, `photo-composition-critic` | Interior design theory, garden and privacy planting, and photo/render composition critique | [curiositech/some_claude_skills](https://github.com/curiositech/some_claude_skills) | MIT |
+| `google-maps-platform` | Google's official router to current Maps docs: Maps JS, 3D maps, Places, Geocoding, Elevation, Routes, Map Tiles, Solar. Fetches its index from gstatic.com and adds Google's usage tags to generated code | [googlemaps/agent-skills](https://github.com/googlemaps/agent-skills) | Apache 2.0 |
+
+The repo already had `threejs-geometry`, `threejs-lighting`, `threejs-materials`, `threejs-textures` and `threejs-skills` from another source, so CloudAI-X's versions of those four were not added (same folder names would clash). Get them from the CloudAI-X repo if you prefer its r186 versions.
+
+**Epic's official Unreal plugin** isn't a folder here. Install it inside Claude Code:
+
+```text
+/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official
+```
+
+**Install from source (no licence, so not copied here).** These repos have no licence file, which means they aren't cleared for redistribution. Clone them yourself for personal use.
+
+| Repo | What it is | Install |
+|---|---|---|
+| [kevinpbuckley/unreal-engine-skills](https://github.com/kevinpbuckley/unreal-engine-skills) | 83 UE 5.9 skills (`ue-*`): Lumen, Nanite, World Partition, landscape, materials, Sequencer, UMG, editor Python, packaging, plus Ultra Dynamic Sky and Weather. The best Unreal set for archviz | See below |
+| [mrSutivu/Unreal-Engine-5-C-Expert-Skills](https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills) | 124 single files on multiplayer, GAS and low-level C++. Not skill folders, little archviz value | `git clone --depth 1 https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills.git ~/src/ue5-cpp-expert` and point Claude at it when needed |
+| [rastian/design-thinking-skills](https://github.com/rastian/design-thinking-skills) | UX/product design-thinking workshop method, not 3D | `git clone https://github.com/rastian/design-thinking-skills.git ~/.claude/skills/design-thinking` |
+
+Kevin Buckley's skills, Mac:
+
+```bash
+git clone --depth 1 https://github.com/kevinpbuckley/unreal-engine-skills.git ~/src/unreal-engine-skills
+mkdir -p ~/.claude/skills
+cp -R ~/src/unreal-engine-skills/skills/*/ue-* ~/.claude/skills/
+```
+
+Windows (PowerShell):
+
+```powershell
+git clone --depth 1 https://github.com/kevinpbuckley/unreal-engine-skills.git "$env:USERPROFILE\src\unreal-engine-skills"
+Get-ChildItem "$env:USERPROFILE\src\unreal-engine-skills\skills\*\ue-*" -Directory | Copy-Item -Recurse -Destination "$env:USERPROFILE\.claude\skills"
+```
+
+**Not recommended:**
+
+- [gmapsscraper/google-maps-agent-skills](https://github.com/gmapsscraper/google-maps-agent-skills): lead-list and email-harvesting skills tied to a paid scraping service. Scraping Google Maps breaks Google's terms, and cold-email harvesting raises GDPR issues.
+- [Mahanaicoach/google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit): a scraper built to dodge Google's bot detection, with hooks that run a script after every shell command, under AGPL-3.0.
+
+**Install just this group** into `~/.claude/skills` (the full `scripts/skills.sh install` also works and security-checks everything first).
+
+Mac (Terminal), from the repo folder:
+
+```bash
+mkdir -p ~/.claude/skills
+for s in ue5-interactive-archviz-app web-3d-interactive-archviz interior-design-archviz unreal-archviz-skill-map plot-map-to-3d-cad \
+  threejs-animation threejs-asset-pipeline threejs-fundamentals threejs-interaction threejs-loaders threejs-performance threejs-postprocessing threejs-react-three-fiber threejs-shaders \
+  unreal-5-9 ue5-mcp unreal-blueprints unreal-cpp-gameplay unreal-enhanced-input unreal-behavior-trees unreal-niagara unreal-packaging \
+  interior-design-expert fancy-yard-landscaper photo-composition-critic google-maps-platform; do
+  cp -R "skills/$s" ~/.claude/skills/
+done
+```
+
+Windows (PowerShell), from the repo folder:
+
+```powershell
+$dst = "$env:USERPROFILE\.claude\skills"; New-Item -ItemType Directory -Force $dst | Out-Null
+$set = 'ue5-interactive-archviz-app','web-3d-interactive-archviz','interior-design-archviz','unreal-archviz-skill-map','plot-map-to-3d-cad',
+  'threejs-animation','threejs-asset-pipeline','threejs-fundamentals','threejs-interaction','threejs-loaders','threejs-performance','threejs-postprocessing','threejs-react-three-fiber','threejs-shaders',
+  'unreal-5-9','ue5-mcp','unreal-blueprints','unreal-cpp-gameplay','unreal-enhanced-input','unreal-behavior-trees','unreal-niagara','unreal-packaging',
+  'interior-design-expert','fancy-yard-landscaper','photo-composition-critic','google-maps-platform'
+foreach ($s in $set) { Copy-Item -Recurse -Force "skills\$s" $dst }
+```
+
+Pick `unreal-5-9` for UE 5.9 or `ue5-mcp` for 5.7 / 5.8, not both. If a skill with the same name is already saved in your Claude account (for example `plot-map-to-3d-cad`), keep one copy only, or the two will compete. Start a new Claude Code session afterwards.
 
 ---
 
