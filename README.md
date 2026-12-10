@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 62 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 144 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-62 skills for AI coding agents. They help with planning, coding, design, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+144 skills for AI coding agents. They help with planning, coding, design, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
 **Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
@@ -207,6 +207,30 @@ From [supabase/agent-skills](https://github.com/supabase/agent-skills).
 |---|---|
 | `supabase` | Works with Supabase the current way: database, auth, storage, CLI and MCP, with a security checklist |
 | `supabase-postgres-best-practices` | Postgres rules for tables, migrations, row security, indexes and slow queries |
+
+### 3D Modeling, Blender & Quad Topology (29)
+From `EL4CTEO/blender-skills`, `MushroomFleet/BlenderRetopology-Skill`, `RobLe3/cc-blender-skill`, `omer-metin`, and Three.js/WebGL libraries.
+
+| Skill | What it does |
+|---|---|
+| `blender-core`, `blender-archviz`, `blender-hardsurface-modeling` | Core Blender 5.x API, archviz scenes, and subdiv/bevel modeling rules |
+| `blender-retopology`, `blender-retopology-uv`, `quad-retopology`, `wireframe-to-3d` | Clean 100% quad edge-flow retopology and UV unwrapping |
+| `blender-pbr-materials`, `blender-texturing`, `blender-texture-baking`, `texture-art` | Organic PBR shaders, EEVEE/Cycles textures, and normal/AO baking |
+| `blender-lighting-lookdev`, `blender-rendering`, `blender-time-of-day`, `blender-asset-qa` | Physical studio/sun lighting, lookdev, rendering, and mesh QA |
+| `blender-clothing`, `blender-environment-kits`, `blender-export-pipelines`, `blender-geometry-nodes`, `blender-pipeline-automation`, `blender-scene-setup`, `blender-workflow-recipes` | Specialized Blender modeling, instancing, export, and automation recipes |
+| `3d-modeling`, `3d-games`, `3d-web-experience`, `game-art`, `environment-art`, `lighting-design`, `voxel-art`, `concept-art`, `art-consistency` | Production 3D modeling, environment art, lighting, and visual consistency |
+| `threejs-skills`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, `shader-programming`, `shader-programming-glsl`, `gltf-material-uv-binding-audit`, `lookdev`, `lookdev-auto`, `color-palette-generator` | Real-time Three.js, GLSL shaders, interactive lookdev studios, and glTF checks |
+
+### Architecture, Revit, Rhino & CAD (29)
+From `AlpacaLabsLLC/skills-for-architects`, `zsenarchitect/archi-magic`, `ProfRino/Nonica-Revit-MCP-Skill`, `shuotao/REVIT_MCP_study`, `ibuilder/master-builder`, and `flowful-ai/cad-skill`.
+
+| Skill | What it does |
+|---|---|
+| `master-builder`, `architecture-knowledge`, `spec-writer`, `zoning-envelope` | Full-lifecycle building design, architectural practice, specs, and zoning |
+| `am-autocad-draw`, `am-corner-guard`, `am-family-tools`, `am-naming-standards`, `am-pyrevit-docs`, `am-revit2rhino`, `am-rhino2revit`, `am-rhino-layer-cleanup`, `am-rhino-model-health` | Safe Revit/Rhino/CAD interoperability, audits, and drawing standards |
+| `nonica-revit-mcp`, `revit-auto-dimension`, `revit-batch-material`, `revit-curtain-wall`, `revit-detect-clashes`, `revit-dwg-beam-import`, `revit-dwg-column-import`, `revit-element-coloring`, `revit-element-query`, `revit-facade-generation`, `revit-finish-schedule-governance`, `revit-ifc-structural-sync`, `revit-scale-drafting-width`, `revit-set-project-units`, `revit-unjoin-geometry` | Revit MCP BIM modeling, DWG/IFC structural sync, clashes, and finishes |
+| `rhino-agent-team`, `rhino-batch-image-export`, `rhino-bom`, `rhino-setup` | Rhino 9 multi-agent modeling, BOM takeoffs, and image exports |
+| `cad-skill`, `drawing-quantity-extract`, `epd-compare`, `ffe-spec-book`, `lighting-report-extract`, `occupancy-calculator`, `product-cut-sheet`, `studio` | Parametric 3D printing/CAD, quantity takeoffs, FF&E spec books, and compliance |
 
 ---
 

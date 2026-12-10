@@ -147,3 +147,13 @@ Whenever you build any app, feature, or software:
 - **Design audit**: Before calling any UI work done, run `impeccable` (for example `/impeccable audit`, then `/impeccable polish`).
 - **Memory**: If the claude-mem plugin is installed, use `mem-search` before redoing past work, and `handoff` at the end of long sessions.
 - **Learn from corrections**: `task-observer` turns the user's corrections and repeated workflows into small skill updates. Show the user each proposed update before applying it.
+
+---
+
+## 11. 3D Modeling, Quad Topology, Blender & Architecture Standards
+Whenever working on Blender, 3D modeling, product visualization, CAD, Revit, or Rhino projects:
+- **Blender & Quad Topology**: Automatically apply `blender-core`, `blender-archviz`, `blender-hardsurface-modeling`, `blender-retopology`, `blender-retopology-uv`, `quad-retopology`, `wireframe-to-3d`, `blender-pbr-materials`, `blender-lighting-lookdev`, `blender-rendering`, and `blender-asset-qa`.
+  - Keep every architectural / product visualization part as an **individual, cleanly named mesh object** (never weld or fuse distinct cushions, frames, legs, or hardware into one mesh).
+  - Maintain **100% pure 4-sided quad topology** with clean subdivision/bevel edge loops, `Smooth by Angle`, real-world metric scale (`1.0 BU = 1m`), and organic procedural PBR shaders ready for EEVEE & Cycles.
+- **Lookdev & Three.js**: Use `lookdev`, `lookdev-auto`, `texture-art`, `threejs-skills`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, and `shader-programming` for interactive/shader verification.
+- **Architecture, Revit, Rhino & CAD**: Apply `master-builder`, `nonica-revit-mcp`, `revit-*`, `am-*`, `rhino-*`, `cad-skill`, `architecture-knowledge`, `spec-writer`, and `zoning-envelope` as needed.
