@@ -104,6 +104,7 @@ rhino-batch-image-export  52e41fab65de4e29  SAFE  scan  SkillSpector static scan
 rhino-bom  7ec0a9122b91fc87  SAFE  scan  SkillSpector static scan
 rhino-setup  6c39344d0bf7f3ec  SAFE  scan  SkillSpector static scan
 scroll-world  13a381e274aae9ac  CAUTION  review  Instructions plus local helpers; drives paid Monid/Higgsfield (optional Codex) after showing a budget, uploads only generated stills to Monid temp storage; no secrets read, no exfiltration
+sculta  74ce966aa6f2d88d  SAFE  scan  SkillSpector static scan
 shader-programming  3bfceec41b9d8cf4  SAFE  scan  SkillSpector static scan
 shader-programming-glsl  f68a80d00e8cebc6  SAFE  scan  SkillSpector static scan
 skill-inspector  f3d4a8ed777e9b26  CAUTION  scan  SkillSpector static scan
