@@ -78,6 +78,7 @@ forms-inputs-checkout  4f728532721d6682  SAFE  scan  SkillSpector static scan
 frontend-agent-skills  49987aa2cb3a5ed1  SAFE  scan  SkillSpector static scan
 game-art  ac9b900a863ef163  SAFE  scan  SkillSpector static scan
 gltf-material-uv-binding-audit  70f0950f51ca5eda  SAFE  scan  SkillSpector static scan
+google-vids-production  1fbb6f6662a52c99  SAFE  scan  SkillSpector static scan
 handoff  a26d8b103b27550f  SAFE  scan  SkillSpector static scan
 how-it-works  b9c99e2fbea94785  SAFE  scan  SkillSpector static scan
 html-to-breakdance  4f052d05c0c3a5e3  SAFE  scan  SkillSpector static scan
