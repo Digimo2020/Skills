@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 144 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 235 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-144 skills for AI coding agents. They help with planning, coding, design, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+235 skills for AI coding agents. They help with planning, coding, design, WordPress and WooCommerce, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
 **Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
