@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 235 agent skills, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 255 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-235 skills for AI coding agents. They help with planning, coding, design, WordPress and WooCommerce, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
+255 skills for AI coding agents. They help with planning, coding, design, WordPress and WooCommerce, 3D modeling (Blender, pure-quad retopology, PBR, Three.js), architecture (Revit, Rhino, CAD), video and film-making, voice-over, pitching, maps, code review, memory and writing. One prompt sets them up, and every skill is security-checked before it is installed.
 
 **Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
 
@@ -231,6 +231,42 @@ From `AlpacaLabsLLC/skills-for-architects`, `zsenarchitect/archi-magic`, `ProfRi
 | `nonica-revit-mcp`, `revit-auto-dimension`, `revit-batch-material`, `revit-curtain-wall`, `revit-detect-clashes`, `revit-dwg-beam-import`, `revit-dwg-column-import`, `revit-element-coloring`, `revit-element-query`, `revit-facade-generation`, `revit-finish-schedule-governance`, `revit-ifc-structural-sync`, `revit-scale-drafting-width`, `revit-set-project-units`, `revit-unjoin-geometry` | Revit MCP BIM modeling, DWG/IFC structural sync, clashes, and finishes |
 | `rhino-agent-team`, `rhino-batch-image-export`, `rhino-bom`, `rhino-setup` | Rhino 9 multi-agent modeling, BOM takeoffs, and image exports |
 | `cad-skill`, `drawing-quantity-extract`, `epd-compare`, `ffe-spec-book`, `lighting-report-extract`, `occupancy-calculator`, `product-cut-sheet`, `studio` | Parametric 3D printing/CAD, quantity takeoffs, FF&E spec books, and compliance |
+
+### Video & Motion Graphics: Remotion (11)
+From [remotion-dev/skills](https://github.com/remotion-dev/skills). Remotion is free for individuals and companies of up to 3 people; larger companies need a Remotion Company License.
+
+| Skill | What it does |
+|---|---|
+| `remotion-create`, `remotion-studio`, `remotion-render`, `remotion-upgrade` | Start a Remotion video project, preview it, render it, and keep it up to date |
+| `remotion-captions`, `remotion-elements`, `remotion-multimedia`, `remotion-interactivity` | Captions, ready-made animated elements, audio and video, and interactive videos |
+| `remotion-saas`, `remotion-docs`, `remotion-license` | Product and SaaS videos, Remotion docs lookup, and licence answers |
+
+`remotion-best-practices`, `remotion-maps` and `remotion-markup` are tracked in `skills-sources.txt` but were blocked by the security scan. They wait in `quarantine/` until they are reviewed with `skill-inspector`.
+
+### Film, Script & Voice-over (5)
+
+| Skill | What it does |
+|---|---|
+| `director` | Thinks like a film director: locks the idea and script first, then plans shots, camera, light and sound ([hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills)) |
+| `scriptwriting` | Writes video scripts and storyboards: hook, problem, solution, proof, one clear ask ([gtmagents/gtm-agents](https://github.com/gtmagents/gtm-agents)) |
+| `explainer-video-guide` | Plans explainer videos: script formulas, pacing, scenes, voice-over and music ([inference-sh/skills](https://github.com/inference-sh/skills)) |
+| `voiceover-direction` | Directs a voice-over: tone, pace, emotion and emphasis ([guia-matthieu/clawfu-skills](https://github.com/guia-matthieu/clawfu-skills)) |
+| `media-svd` | Makes AI video clips with free, open-source models. Needs a strong graphics card ([damionrashford/media-os](https://github.com/damionrashford/media-os)) |
+
+### Pitch & Business Development (2)
+
+| Skill | What it does |
+|---|---|
+| `sales-narrative` | Builds a pitch story in 8 steps, based on April Dunford's *Sales Pitch* ([guia-matthieu/clawfu-skills](https://github.com/guia-matthieu/clawfu-skills)) |
+| `pitch-pro` | Coaches pitches: elevator pitch, objections and follow-ups ([dvcrn/openclaw-skills-marketplace](https://github.com/dvcrn/openclaw-skills-marketplace)) |
+
+### Google Maps (2)
+From [googlemaps/agent-skills](https://github.com/googlemaps/agent-skills).
+
+| Skill | What it does |
+|---|---|
+| `google-maps-platform` | Builds with Google Maps: maps, places, routes, 3D and Street View. Explains the free Demo Key |
+| `migrating-navsdk-7x-to-8x-android` | Upgrades an Android app from Navigation SDK 7 to 8 |
 
 ---
 

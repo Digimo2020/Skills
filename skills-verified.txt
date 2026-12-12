@@ -59,6 +59,7 @@ design-system  5efa7bad5bafdd55  CAUTION  scan  SkillSpector static scan
 design-system-synthesizer  3a15d2261152857c  CAUTION  scan  SkillSpector static scan
 design-taste-frontend  1d4ff01c096e6051  CAUTION  review  Same content as taste-skill: headless Chrome screenshot scripts, no external transmission
 diagnosing-superpowers  7f07b04162a36ae5  CAUTION  scan  SkillSpector static scan
+director  47bdb88d5562a5cc  CAUTION  scan  SkillSpector static scan
 dispatching-parallel-agents  62cea6b4ab440a6c  SAFE  scan  SkillSpector static scan
 do  90069bca76aecc23  SAFE  scan  SkillSpector static scan
 docs-writer  6da99668ee679294  SAFE  scan  SkillSpector static scan
@@ -67,6 +68,7 @@ elementor  f754b018c8e977d8  CAUTION  scan  SkillSpector static scan
 environment-art  8c75f3bbe2b9feca  SAFE  scan  SkillSpector static scan
 epd-compare  565c47cdddaf74a1  SAFE  scan  SkillSpector static scan
 executing-plans  068e46aab72f8998  CAUTION  scan  SkillSpector static scan
+explainer-video-guide  5e5b591e4b2f0863  SAFE  scan  SkillSpector static scan
 ffe-spec-book  b4216907469244ef  SAFE  scan  SkillSpector static scan
 figma-to-bricks  6cce292bcea9db90  SAFE  scan  SkillSpector static scan
 figma-to-divi  64beb760b7e3df22  SAFE  scan  SkillSpector static scan
@@ -78,6 +80,7 @@ forms-inputs-checkout  4f728532721d6682  SAFE  scan  SkillSpector static scan
 frontend-agent-skills  49987aa2cb3a5ed1  SAFE  scan  SkillSpector static scan
 game-art  ac9b900a863ef163  SAFE  scan  SkillSpector static scan
 gltf-material-uv-binding-audit  70f0950f51ca5eda  SAFE  scan  SkillSpector static scan
+google-maps-platform  172b1ca25173e139  CAUTION  scan  SkillSpector static scan
 handoff  a26d8b103b27550f  SAFE  scan  SkillSpector static scan
 how-it-works  b9c99e2fbea94785  SAFE  scan  SkillSpector static scan
 html-to-breakdance  4f052d05c0c3a5e3  SAFE  scan  SkillSpector static scan
@@ -97,6 +100,7 @@ lookdev  a27138343b2d3b9e  SAFE  scan  SkillSpector static scan
 lookdev-auto  8abab56695c5081a  SAFE  scan  SkillSpector static scan
 make-plan  b857238a71becb79  SAFE  scan  SkillSpector static scan
 master-builder  8b9864d4134d1159  CAUTION  scan  SkillSpector static scan
+media-svd  71a2773931c7aeaf  CAUTION  scan  SkillSpector static scan
 mem-search  01016af8258eabf7  SAFE  scan  SkillSpector static scan
 migrate-beaver-builder-to-bricks  f1044575856b9519  SAFE  scan  SkillSpector static scan
 migrate-beaver-builder-to-gutenberg  577c6ca9a0be32aa  SAFE  scan  SkillSpector static scan
@@ -114,16 +118,29 @@ migrate-thrive-architect-to-gutenberg  a41ca87f3a515f0c  SAFE  scan  SkillSpecto
 migrate-visual-composer-to-gutenberg  097e271757786d58  SAFE  scan  SkillSpector static scan
 migrate-wpbakery-to-bricks  d6d17a1072cc0795  SAFE  scan  SkillSpector static scan
 migrate-wpbakery-to-gutenberg  59606f4402902983  CAUTION  scan  SkillSpector static scan
+migrating-navsdk-7x-to-8x-android  174712e089884627  SAFE  scan  SkillSpector static scan
 mobile-experience-report  f6b33f40b8a19203  SAFE  scan  SkillSpector static scan
 murmur-review-loop  688600ac9f45f037  SAFE  scan  SkillSpector static scan
 nonica-revit-mcp  6d2500cbe4c06e1b  SAFE  scan  SkillSpector static scan
 occupancy-calculator  ea28f664dc583081  SAFE  scan  SkillSpector static scan
 page-template-library  2fe98c546768782f  SAFE  scan  SkillSpector static scan
+pitch-pro  6d7bbf178d374986  SAFE  scan  SkillSpector static scan
 pr-creator  4d7555781bbde772  SAFE  scan  SkillSpector static scan
 prime-the-agent  0a7a2c8095ae9e01  SAFE  scan  SkillSpector static scan
 product-cut-sheet  67a877e5296356c0  SAFE  scan  SkillSpector static scan
 quad-retopology  c1422c3715029a34  SAFE  scan  SkillSpector static scan
 receiving-code-review  a2e9c70c0f2630d5  SAFE  scan  SkillSpector static scan
+remotion-captions  97a198ce9dfa009a  SAFE  scan  SkillSpector static scan
+remotion-create  141b98d56d6ebbb2  SAFE  scan  SkillSpector static scan
+remotion-docs  de587dea5e128a06  SAFE  scan  SkillSpector static scan
+remotion-elements  f8867980ac93c02e  SAFE  scan  SkillSpector static scan
+remotion-interactivity  f8dbfc6ffcb33068  SAFE  scan  SkillSpector static scan
+remotion-license  ecb65ef055859fdf  SAFE  scan  SkillSpector static scan
+remotion-multimedia  1891f7c5bbd32065  SAFE  scan  SkillSpector static scan
+remotion-render  1a84b63767164612  SAFE  scan  SkillSpector static scan
+remotion-saas  329af729e5298b49  SAFE  scan  SkillSpector static scan
+remotion-studio  ad9928f5b56a0274  SAFE  scan  SkillSpector static scan
+remotion-upgrade  683b2a1b1f23c17d  SAFE  scan  SkillSpector static scan
 requesting-code-review  f0e51793c1ca19a9  SAFE  scan  SkillSpector static scan
 respira-builder-edits  91c3538bf4a0bf01  SAFE  scan  SkillSpector static scan
 respira-setup-assistant  ec3b57b36702bfa2  SAFE  scan  SkillSpector static scan
@@ -149,6 +166,8 @@ rhino-agent-team  d3170a4e776eb6a9  CAUTION  scan  SkillSpector static scan
 rhino-batch-image-export  52e41fab65de4e29  SAFE  scan  SkillSpector static scan
 rhino-bom  7ec0a9122b91fc87  SAFE  scan  SkillSpector static scan
 rhino-setup  6c39344d0bf7f3ec  SAFE  scan  SkillSpector static scan
+sales-narrative  69d1a6e7ea4cd941  SAFE  scan  SkillSpector static scan
+scriptwriting  902b98d55bc72014  SAFE  scan  SkillSpector static scan
 scroll-world  13a381e274aae9ac  CAUTION  review  Instructions plus local helpers; drives paid Monid/Higgsfield (optional Codex) after showing a budget, uploads only generated stills to Monid temp storage; no secrets read, no exfiltration
 sculta  74ce966aa6f2d88d  SAFE  scan  SkillSpector static scan
 seo-aeo-amplifier  6e36f0f52b781b23  SAFE  scan  SkillSpector static scan
@@ -193,6 +212,7 @@ using-superpowers  2721b676d8f22ba6  CAUTION  scan  SkillSpector static scan
 ux-usability-foundations  34c40a2c90706ce4  SAFE  scan  SkillSpector static scan
 ux-writing-content-design  27c5c64c4dfad139  CAUTION  scan  SkillSpector static scan
 verification-before-completion  2e5c5f8225aa6e3e  SAFE  scan  SkillSpector static scan
+voiceover-direction  3ba040cb56c6fddb  SAFE  scan  SkillSpector static scan
 voxel-art  522af36bf3eee199  SAFE  scan  SkillSpector static scan
 wireframe-to-3d  7d83474d0c19b43e  CAUTION  scan  SkillSpector static scan
 woo-agent-storefront  aab576f748463ce5  SAFE  scan  SkillSpector static scan
