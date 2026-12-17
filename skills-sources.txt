@@ -162,3 +162,31 @@ respira-press/agent-skills-wordpress      skills/wordpress-security-review
 respira-press/agent-skills-wordpress      skills/wordpress-site-dna
 respira-press/agent-skills-wordpress      wordpress-mcp-dev
 # own copies: jorgerosal/wordpress-skills (3 renamed jr- to avoid clashing with WordPress/agent-skills) and get-proofpilot/claude-elementor-skill (elementor)
+# UX Debate (hueyexe): one expert viewpoint per skill
+hueyexe/frontend-agent-skills   ux-usability-foundations
+hueyexe/frontend-agent-skills   information-architecture-navigation
+hueyexe/frontend-agent-skills   accessibility-inclusive-design
+hueyexe/frontend-agent-skills   interaction-patterns-components
+hueyexe/frontend-agent-skills   forms-inputs-checkout
+hueyexe/frontend-agent-skills   ui-visual-composition
+hueyexe/frontend-agent-skills   ux-writing-content-design
+
+# Gemini CLI (Google): review, docs and PR skills
+google-gemini/gemini-cli        .gemini/skills/code-reviewer
+google-gemini/gemini-cli        .gemini/skills/review-duplication
+google-gemini/gemini-cli        .gemini/skills/string-reviewer
+google-gemini/gemini-cli        .gemini/skills/docs-writer
+google-gemini/gemini-cli        .gemini/skills/pr-creator
+
+# UI/UX Pro Max (nextlevelbuilder)
+nextlevelbuilder/ui-ux-pro-max-skill  .claude/skills/ui-ux-pro-max
+nextlevelbuilder/ui-ux-pro-max-skill  .claude/skills/design
+nextlevelbuilder/ui-ux-pro-max-skill  .claude/skills/design-system
+nextlevelbuilder/ui-ux-pro-max-skill  .claude/skills/brand
+
+# Taste (Leonxlnx). design-taste-frontend is a copy of taste-skill under its second name.
+Leonxlnx/taste-skill            skills/taste-skill
+
+# Agentation (Benji Taylor): visual feedback
+benjitaylor/agentation          skills/agentation
+benjitaylor/agentation          skills/agentation-self-driving
