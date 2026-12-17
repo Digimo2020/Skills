@@ -131,7 +131,7 @@ def build():
         cards.append(
             f'<g transform="translate({x} {y})"><rect width="{w}" height="{h}" rx="14" fill="{fill}"/>'
             f'<text x="20" y="38" font-weight="700" fill="{dark}">{title.replace("&", "&amp;")}</text>'
-            f'<text x="20" y="66" fill="{mid}">{len(items)} · {short}</text></g>')
+            f'<text x="20" y="66" fill="{mid}">{len(items)} · {short.replace("&", "&amp;")}</text></g>')
     (ROOT / "docs" / "skill-groups.svg").write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" '
         f'role="img" aria-label="{len(by_group)} skill groups with {total} skills">\n'

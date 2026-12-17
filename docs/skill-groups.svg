@@ -19,7 +19,7 @@
       <g transform="translate(320 388)"><rect width="268" height="88" rx="14" fill="#ccfbf1"/><text x="20" y="38" font-weight="700" fill="#134e4a">Unreal &amp; Archviz</text><text x="20" y="66" fill="#0f766e">18 · Unreal, interiors, maps</text></g>
       <g transform="translate(600 388)"><rect width="268" height="88" rx="14" fill="#fee2e2"/><text x="20" y="38" font-weight="700" fill="#7f1d1d">Video, Voice &amp; Pitch</text><text x="20" y="66" fill="#b91c1c">18 · Remotion, scripts, pitch</text></g>
       <g transform="translate(880 388)"><rect width="268" height="88" rx="14" fill="#e0e7ff"/><text x="20" y="38" font-weight="700" fill="#312e81">Revit, Rhino &amp; CAD</text><text x="20" y="66" fill="#4338ca">28 · BIM automation</text></g>
-      <g transform="translate(40 488)"><rect width="268" height="88" rx="14" fill="#f1f5f9"/><text x="20" y="38" font-weight="700" fill="#0f172a">Architecture Practice</text><text x="20" y="66" fill="#475569">11 · specs, codes, FF&E</text></g>
+      <g transform="translate(40 488)"><rect width="268" height="88" rx="14" fill="#f1f5f9"/><text x="20" y="38" font-weight="700" fill="#0f172a">Architecture Practice</text><text x="20" y="66" fill="#475569">11 · specs, codes, FF&amp;E</text></g>
     </g>
   </g>
 </svg>
