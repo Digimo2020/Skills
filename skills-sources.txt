@@ -190,3 +190,32 @@ Leonxlnx/taste-skill            skills/taste-skill
 # Agentation (Benji Taylor): visual feedback
 benjitaylor/agentation          skills/agentation
 benjitaylor/agentation          skills/agentation-self-driving
+
+# Google Maps Platform
+googlemaps/agent-skills         skills/google-maps-platform
+googlemaps/agent-skills         skills/google-maps-platform-utils/migrating-navsdk-7x-to-8x-android
+
+# Remotion (video in React)
+remotion-dev/skills             skills/remotion-best-practices
+remotion-dev/skills             skills/remotion-captions
+remotion-dev/skills             skills/remotion-create
+remotion-dev/skills             skills/remotion-docs
+remotion-dev/skills             skills/remotion-elements
+remotion-dev/skills             skills/remotion-interactivity
+remotion-dev/skills             skills/remotion-license
+remotion-dev/skills             skills/remotion-maps
+remotion-dev/skills             skills/remotion-markup
+remotion-dev/skills             skills/remotion-multimedia
+remotion-dev/skills             skills/remotion-render
+remotion-dev/skills             skills/remotion-saas
+remotion-dev/skills             skills/remotion-studio
+remotion-dev/skills             skills/remotion-upgrade
+
+# Video, film, voice-over and pitch
+damionrashford/media-os         skills/media-svd
+hoodini/ai-agents-skills        skills/director
+gtmagents/gtm-agents            plugins/video-marketing/skills/scriptwriting
+guia-matthieu/clawfu-skills     skills/audio/voiceover-direction
+guia-matthieu/clawfu-skills     skills/sales/sales-narrative
+dvcrn/openclaw-skills-marketplace  plugins/agistack--pitch-pro/skills/pitch-pro
+inference-sh/skills             guides/video/explainer-video-guide
