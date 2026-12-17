@@ -45,10 +45,10 @@ GROUPS = {
     "woo":     ("WooCommerce", "products, sales, checkout",
                 "Run a store: catalog, pricing, campaigns and health checks.",
                 "#fae8ff", "#701a75", "#a21caf"),
-    "migrate": ("Builder Migrations", "move between page builders",
+    "migrate": ("Builder Migrations", "builder to builder",
                 "Move a site from one page builder to another. Each skill is named `migrate-<from>-to-<to>`.",
                 "#ffedd5", "#7c2d12", "#c2410c"),
-    "blender": ("Blender", "model, texture, light, render",
+    "blender": ("Blender", "model, light, render",
                 "Blender 5.x by script or MCP. Start with `global-3d-architectural-rules` and `blender-core`.",
                 "#fef9c3", "#713f12", "#a16207"),
     "art3d":   ("3D, Game Art & Web 3D", "Three.js, shaders, CAD",
@@ -138,7 +138,7 @@ def build():
         f'  <rect width="1200" height="{height}" rx="24" fill="#f8fafc"/>\n'
         f'  <g font-family="{FONT}">\n'
         f'    <text x="40" y="58" font-size="26" font-weight="700" fill="#0f172a">{len(by_group)} groups · {total} skills</text>\n'
-        f'    <g font-size="18">\n      ' + "\n      ".join(cards) + "\n    </g>\n  </g>\n</svg>\n", encoding="utf-8")
+        f'    <g font-size="17">\n      ' + "\n      ".join(cards) + "\n    </g>\n  </g>\n</svg>\n", encoding="utf-8")
     print(f"{total} skills in {len(by_group)} groups written to README.md and docs/.")
 
 

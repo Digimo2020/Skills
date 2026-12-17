@@ -93,8 +93,8 @@ Click a group to open its list.
 | [WordPress Development](#wpdev) | 35 | Plugins, blocks, themes |
 | [WordPress Site Building](#wpsite) | 34 | Pages, audits, SEO |
 | [WooCommerce](#woo) | 6 | Products, sales, checkout |
-| [Builder Migrations](#migrate) | 16 | Move between page builders |
-| [Blender](#blender) | 23 | Model, texture, light, render |
+| [Builder Migrations](#migrate) | 16 | Builder to builder |
+| [Blender](#blender) | 23 | Model, light, render |
 | [3D, Game Art & Web 3D](#art3d) | 29 | Three.js, shaders, CAD |
 | [Unreal & Archviz](#unreal) | 18 | Unreal, interiors, maps |
 | [Video, Voice & Pitch](#video) | 18 | Remotion, scripts, pitch |
