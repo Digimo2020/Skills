@@ -1,72 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="7 skill categories with 255 skills: Software and Coding 45, Design and UI 18, WordPress and WooCommerce 90, Video and Film 16, 3D, Images and Art 43, Architecture and Construction 40, Business and Writing 3">
-  <defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-  <rect width="1200" height="640" rx="24" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="616" viewBox="0 0 1200 616" role="img" aria-label="17 skill groups with 284 skills">
+  <rect width="1200" height="616" rx="24" fill="#f8fafc"/>
   <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-  <text x="40" y="62" font-size="28" font-weight="700" fill="#0f172a">7 categories · 255 skills</text>
-  <text x="1160" y="62" font-size="17" fill="#64748b" text-anchor="end">Bar = share of all skills</text>
-  <g transform="translate(40 108)">
-    <rect width="266" height="228" rx="18" fill="#e0f2fe"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#0284c7">45</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#0c4a6e">Software &amp; Coding</text>
-    <text x="24" y="150" font-size="17" fill="#0c4a6e" fill-opacity="0.85">Plan, build, test and</text><text x="24" y="174" font-size="17" fill="#0c4a6e" fill-opacity="0.85">review apps</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#0c4a6e" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="38" height="8" rx="4" fill="#0284c7"/>
-  </g>
-  <g transform="translate(324 108)">
-    <rect width="266" height="228" rx="18" fill="#fce7f3"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#db2777">18</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#831843">Design &amp; UI</text>
-    <text x="24" y="150" font-size="17" fill="#831843" fill-opacity="0.85">Make apps and pages look</text><text x="24" y="174" font-size="17" fill="#831843" fill-opacity="0.85">and feel great</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#831843" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="15" height="8" rx="4" fill="#db2777"/>
-  </g>
-  <g transform="translate(608 108)">
-    <rect width="266" height="228" rx="18" fill="#e0e7ff"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#4f46e5">90</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#312e81">WordPress &amp; Shops</text>
-    <text x="24" y="150" font-size="17" fill="#312e81" fill-opacity="0.85">Build, move, fix and grow</text><text x="24" y="174" font-size="17" fill="#312e81" fill-opacity="0.85">WordPress sites and shops</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#312e81" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="77" height="8" rx="4" fill="#4f46e5"/>
-  </g>
-  <g transform="translate(892 108)">
-    <rect width="266" height="228" rx="18" fill="#ffedd5"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#ea580c">16</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#7c2d12">Video &amp; Film</text>
-    <text x="24" y="150" font-size="17" fill="#7c2d12" fill-opacity="0.85">Scripts, voice-over, motion</text><text x="24" y="174" font-size="17" fill="#7c2d12" fill-opacity="0.85">graphics and video</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#7c2d12" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="14" height="8" rx="4" fill="#ea580c"/>
-  </g>
-  <g transform="translate(40 354)">
-    <rect width="266" height="228" rx="18" fill="#dcfce7"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#16a34a">43</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#14532d">3D, Images &amp; Art</text>
-    <text x="24" y="150" font-size="17" fill="#14532d" fill-opacity="0.85">Blender, 3D models,</text><text x="24" y="174" font-size="17" fill="#14532d" fill-opacity="0.85">textures and art</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#14532d" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="37" height="8" rx="4" fill="#16a34a"/>
-  </g>
-  <g transform="translate(324 354)">
-    <rect width="266" height="228" rx="18" fill="#fef3c7"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#d97706">40</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#78350f">Architecture &amp; BIM</text>
-    <text x="24" y="150" font-size="17" fill="#78350f" fill-opacity="0.85">Revit, Rhino, CAD, BIM and</text><text x="24" y="174" font-size="17" fill="#78350f" fill-opacity="0.85">building specs</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#78350f" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="34" height="8" rx="4" fill="#d97706"/>
-  </g>
-  <g transform="translate(608 354)">
-    <rect width="266" height="228" rx="18" fill="#ede9fe"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#7c3aed">3</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#4c1d95">Business &amp; Writing</text>
-    <text x="24" y="150" font-size="17" fill="#4c1d95" fill-opacity="0.85">Pitches, sales stories and</text><text x="24" y="174" font-size="17" fill="#4c1d95" fill-opacity="0.85">natural writing</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="#4c1d95" fill-opacity="0.12"/>
-    <rect x="24" y="196" width="6" height="8" rx="4" fill="#7c3aed"/>
-  </g>
-  <g transform="translate(892 354)">
-    <rect width="266" height="228" rx="18" fill="#0f172a"/>
-    <text x="24" y="58" font-size="46" font-weight="800" fill="#7dd3fc">255</text>
-    <text x="24" y="100" font-size="21" font-weight="700" fill="#f8fafc">Skills in total</text>
-    <text x="24" y="150" font-size="17" fill="#cbd5e1">Every one is security-</text>
-    <text x="24" y="174" font-size="17" fill="#cbd5e1">checked before install</text>
-    <rect x="24" y="196" width="218" height="8" rx="4" fill="url(#accent)"/>
-  </g>
+    <text x="40" y="58" font-size="26" font-weight="700" fill="#0f172a">17 groups · 284 skills</text>
+    <g font-size="18">
+      <g transform="translate(40 88)"><rect width="268" height="88" rx="14" fill="#e0f2fe"/><text x="20" y="38" font-weight="700" fill="#0c4a6e">Plan &amp; Build</text><text x="20" y="66" fill="#0369a1">16 · plan, test, debug, verify</text></g>
+      <g transform="translate(320 88)"><rect width="268" height="88" rx="14" fill="#ede9fe"/><text x="20" y="38" font-weight="700" fill="#4c1d95">Spec Kit</text><text x="20" y="66" fill="#6d28d9">10 · spec before code</text></g>
+      <g transform="translate(600 88)"><rect width="268" height="88" rx="14" fill="#dcfce7"/><text x="20" y="38" font-weight="700" fill="#14532d">Review &amp; Writing</text><text x="20" y="66" fill="#15803d">6 · review, docs, PRs, copy</text></g>
+      <g transform="translate(880 88)"><rect width="268" height="88" rx="14" fill="#fef3c7"/><text x="20" y="38" font-weight="700" fill="#78350f">Memory</text><text x="20" y="66" fill="#b45309">8 · remember past work</text></g>
+      <g transform="translate(40 188)"><rect width="268" height="88" rx="14" fill="#e2e8f0"/><text x="20" y="38" font-weight="700" fill="#0f172a">Skill Tools &amp; Data</text><text x="20" y="66" fill="#334155">5 · find, check, Supabase</text></g>
+      <g transform="translate(320 188)"><rect width="268" height="88" rx="14" fill="#ffe4e6"/><text x="20" y="38" font-weight="700" fill="#881337">Design &amp; UI</text><text x="20" y="66" fill="#be123c">13 · styles, taste, polish</text></g>
+      <g transform="translate(600 188)"><rect width="268" height="88" rx="14" fill="#fce7f3"/><text x="20" y="38" font-weight="700" fill="#831843">UX Debate</text><text x="20" y="66" fill="#be185d">8 · six expert viewpoints</text></g>
+      <g transform="translate(880 188)"><rect width="268" height="88" rx="14" fill="#dbeafe"/><text x="20" y="38" font-weight="700" fill="#1e3a8a">WordPress Development</text><text x="20" y="66" fill="#1d4ed8">35 · plugins, blocks, themes</text></g>
+      <g transform="translate(40 288)"><rect width="268" height="88" rx="14" fill="#cffafe"/><text x="20" y="38" font-weight="700" fill="#164e63">WordPress Site Building</text><text x="20" y="66" fill="#0e7490">34 · pages, audits, SEO</text></g>
+      <g transform="translate(320 288)"><rect width="268" height="88" rx="14" fill="#fae8ff"/><text x="20" y="38" font-weight="700" fill="#701a75">WooCommerce</text><text x="20" y="66" fill="#a21caf">6 · products, sales, checkout</text></g>
+      <g transform="translate(600 288)"><rect width="268" height="88" rx="14" fill="#ffedd5"/><text x="20" y="38" font-weight="700" fill="#7c2d12">Builder Migrations</text><text x="20" y="66" fill="#c2410c">16 · move between page builders</text></g>
+      <g transform="translate(880 288)"><rect width="268" height="88" rx="14" fill="#fef9c3"/><text x="20" y="38" font-weight="700" fill="#713f12">Blender</text><text x="20" y="66" fill="#a16207">23 · model, texture, light, render</text></g>
+      <g transform="translate(40 388)"><rect width="268" height="88" rx="14" fill="#d1fae5"/><text x="20" y="38" font-weight="700" fill="#064e3b">3D, Game Art &amp; Web 3D</text><text x="20" y="66" fill="#047857">29 · Three.js, shaders, CAD</text></g>
+      <g transform="translate(320 388)"><rect width="268" height="88" rx="14" fill="#ccfbf1"/><text x="20" y="38" font-weight="700" fill="#134e4a">Unreal &amp; Archviz</text><text x="20" y="66" fill="#0f766e">18 · Unreal, interiors, maps</text></g>
+      <g transform="translate(600 388)"><rect width="268" height="88" rx="14" fill="#fee2e2"/><text x="20" y="38" font-weight="700" fill="#7f1d1d">Video, Voice &amp; Pitch</text><text x="20" y="66" fill="#b91c1c">18 · Remotion, scripts, pitch</text></g>
+      <g transform="translate(880 388)"><rect width="268" height="88" rx="14" fill="#e0e7ff"/><text x="20" y="38" font-weight="700" fill="#312e81">Revit, Rhino &amp; CAD</text><text x="20" y="66" fill="#4338ca">28 · BIM automation</text></g>
+      <g transform="translate(40 488)"><rect width="268" height="88" rx="14" fill="#f1f5f9"/><text x="20" y="38" font-weight="700" fill="#0f172a">Architecture Practice</text><text x="20" y="66" fill="#475569">11 · specs, codes, FF&E</text></g>
+    </g>
   </g>
 </svg>

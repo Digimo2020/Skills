@@ -1,0 +1,287 @@
+# The skill catalog shown in README.md. One skill per line:  <skill>	<group>	<what it does>
+# Columns are separated by a TAB. Groups are defined in scripts/build-catalog.py.
+# After editing, run:  python3 scripts/build-catalog.py
+task-orchestrator	plan	Splits any task into small tasks, picks the expert skill and model for each, checks each one, then checks the whole result
+using-superpowers	plan	Shows the agent how to find and use skills
+brainstorming	plan	Explores ideas before building
+writing-plans	plan	Turns a task into a step-by-step plan
+executing-plans	plan	Follows a plan step by step
+subagent-driven-development	plan	Gives plan steps to helper agents
+dispatching-parallel-agents	plan	Runs separate tasks at the same time
+test-driven-development	plan	Writes the test first, then the code
+systematic-debugging	plan	Finds the real cause of a bug
+verification-before-completion	plan	Proves the work runs before saying it's done
+requesting-code-review	plan	Asks for a review before merging
+receiving-code-review	plan	Checks review feedback before acting on it
+using-git-worktrees	plan	Works in a separate copy of the repo
+finishing-a-development-branch	plan	Merges, opens a PR or cleans up when done
+writing-skills	plan	Creates and tests new skills
+diagnosing-superpowers	plan	Explains why a session went wrong
+spec-kit	spec	Runs the whole spec-first workflow
+speckit-constitution	spec	Sets the project's rules
+speckit-specify	spec	Writes the feature spec
+speckit-clarify	spec	Answers open questions in the spec
+speckit-plan	spec	Writes the technical plan
+speckit-checklist	spec	Checks the spec's quality
+speckit-tasks	spec	Splits the plan into tasks
+speckit-analyze	spec	Checks spec, plan and tasks match
+speckit-implement	spec	Builds from the tasks
+speckit-converge	spec	Makes the build match the spec
+code-reviewer	review	Reviews code changes or a PR
+review-duplication	review	Finds repeated code
+string-reviewer	review	Checks text users will see
+docs-writer	review	Writes and edits docs
+pr-creator	review	Opens pull requests
+human-writing-standard	review	Makes writing sound natural and human
+mem-search	memory	Searches what you did in past sessions
+smart-explore	memory	Reads code structure without opening whole files
+make-plan	memory	Writes a phased plan with research
+do	memory	Carries out a plan with helper agents
+handoff	memory	Writes notes so a new session can continue
+how-it-works	memory	Explains how the memory works
+timeline-report	memory	Writes the story of a project's history
+knowledge-agent	memory	Builds a searchable knowledge base from memory
+find-skills	tools	Finds and installs new skills
+skill-inspector	tools	Checks a skill is safe before install
+task-observer	tools	Learns from your corrections and improves skills
+supabase	tools	Supabase database, auth, storage, CLI and MCP, with a security checklist
+supabase-postgres-best-practices	tools	Postgres rules for tables, migrations, row security and slow queries
+ui-ux-pro-max	design	Picks styles, colours and fonts for a UI
+design	design	Designs logos, layouts and visuals
+design-system	design	Builds design tokens and components
+brand	design	Sets brand voice and look
+taste-skill	design	Stops generic, template-looking UI
+design-taste-frontend	design	Same as taste-skill, under its second name
+impeccable	design	Designs, audits and polishes a frontend. Try `/impeccable audit`
+agentation	design	Click any part of your app to give feedback
+agentation-self-driving	design	Reviews a UI in a browser on its own
+scroll-world	design	Homepage where scrolling flies a camera through scenes (uses paid AI video)
+color-palette-generator	design	Makes an HTML colour palette with codes and contrast checks
+lookdev	design	Local studio with sliders to tune AI output by eye
+lookdev-auto	design	Lets a vision model rate variants and tune the look in a loop
+frontend-agent-skills	ux	Runs the UX debate and picks the best design
+ux-usability-foundations	ux	Makes the UI easy to use
+information-architecture-navigation	ux	Organises pages and menus
+accessibility-inclusive-design	ux	Makes the UI work for everyone
+interaction-patterns-components	ux	Picks the right UI patterns
+forms-inputs-checkout	ux	Makes forms and checkout simple
+ui-visual-composition	ux	Fixes spacing, layout and hierarchy
+ux-writing-content-design	ux	Writes clear button and screen text
+wordpress-router	wpdev	Classifies a WordPress repo and points to the right skill
+wp-project-triage	wpdev	Inspects a WordPress repo and reports what it is
+wp-plugin-development	wpdev	Builds plugins: hooks, settings, security, release
+wp-block-development	wpdev	Builds Gutenberg blocks
+wp-block-themes	wpdev	Builds block themes with theme.json and templates
+wp-theme-development	wpdev	Reviews theme code and block theme patterns
+wp-patterns	wpdev	Creates and reviews block patterns
+wp-interactivity-api	wpdev	Builds features with the Interactivity API
+wp-rest-api	wpdev	Builds and debugs REST API routes
+wp-rest-api-development	wpdev	Reviews custom REST routes and permissions
+wp-abilities-api	wpdev	Works with the WordPress Abilities API
+wp-ability-development	wpdev	Designs and reviews one ability's schema and behaviour
+wp-abilities-audit	wpdev	Audits a plugin's REST surface and proposes abilities
+wp-admin-ui-development	wpdev	Reviews admin pages, settings screens and notices
+wpds	wpdev	Builds UI with the WordPress Design System
+wp-acf-and-content-modeling	wpdev	Reviews ACF fields, post types and taxonomies
+wp-headless-and-wpgraphql	wpdev	Reviews headless WordPress and WPGraphQL setups
+wp-wpcli-and-ops	wpdev	Runs WP-CLI safely: search-replace, database, plugins
+jr-wp-wpcli-and-ops	wpdev	Review-style checks for WP-CLI and operations
+jr-wp-block-development	wpdev	Review-style checks for block editor code
+wp-phpstan	wpdev	Sets up and fixes PHPStan in WordPress projects
+wp-phpstan-review	wpdev	Reviews a PHPStan setup and baseline
+wp-test-strategy	wpdev	Plans PHPUnit, integration and end-to-end tests
+wp-ci-cd-and-release-engineering	wpdev	Reviews pipelines, builds and releases
+wp-migration-upgrade-review	wpdev	Reviews database migrations and upgrade routines
+wp-env	wpdev	Sets up a local site with wp-env
+wp-playground	wpdev	Routes WordPress Playground work to the right skill
+wp-playground-development	wpdev	Reviews Playground setups and Blueprints
+blueprint	wpdev	Writes and validates Playground Blueprint JSON
+wp-plugin-directory-guidelines	wpdev	Checks a plugin against WordPress.org rules
+wp-accessibility-review	wpdev	Reviews themes, blocks and admin for accessibility
+wp-performance-review	wpdev	Reviews WordPress PHP code for speed problems
+wp-site-audit-and-onboarding	wpdev	Audits a site or repo you just inherited
+wp-woocommerce-dev	wpdev	Reviews WooCommerce extension code
+novamira	wpdev	Runs Novamira-enabled sites through its CLI
+elementor	wpsite	Builds and edits Elementor pages from the CLI on any site
+build-elementor-page	wpsite	Builds an Elementor page from a brief or mockup
+build-oxygen6-page	wpsite	Builds pages and templates on Oxygen 6
+figma-to-elementor	wpsite	Rebuilds a Figma frame in Elementor
+figma-to-gutenberg	wpsite	Rebuilds a Figma frame in blocks
+figma-to-bricks	wpsite	Rebuilds a Figma frame in Bricks
+figma-to-divi	wpsite	Rebuilds a Figma frame in Divi
+html-to-page	wpsite	Recreates a finished HTML page in any builder
+html-to-bricks	wpsite	Converts HTML to Bricks
+html-to-breakdance	wpsite	Converts HTML to Breakdance
+respira-workflow	wpsite	Sets how to work on a site through Respira
+respira-setup-assistant	wpsite	Sets up and fixes the Respira connection
+respira-builder-edits	wpsite	Makes precise edits inside page-builder pages
+respira-site-audit	wpsite	Scores a site for SEO, speed and accessibility
+wordpress-editing-safety	wpsite	Safety rules for editing a live site
+site-onboarding	wpsite	First connection to a site and what can be done on it
+prime-the-agent	wpsite	Learns a site's builder, theme and plugins at session start
+wordpress-site-dna	wpsite	Reports what is running on a site
+art-direction	wpsite	Loads the site's saved art direction before any page build
+design-system-synthesizer	wpsite	Extracts design tokens and a style guide from a site
+brand-voice-synthesizer	wpsite	Extracts your brand voice from existing content
+page-template-library	wpsite	Saves a page as a reusable template
+custom-post-type-architect	wpsite	Creates custom post types like portfolio or events
+content-portability	wpsite	Exports and backs up pages before editing
+internal-link-builder	wpsite	Builds internal links and fixes orphaned pages
+seo-aeo-amplifier	wpsite	Audits search and AI-answer visibility
+conversion-audit	wpsite	Finds what is hurting conversion
+mobile-experience-report	wpsite	Finds layout problems on phones
+stale-content-detector	wpsite	Finds old content to refresh or archive
+technical-debt-audit	wpsite	Finds unused plugins and orphaned shortcodes
+wordpress-security-review	wpsite	Checks a site for vulnerabilities and hacks
+wordpress-ai-image-optimizer	wpsite	Audits and compresses the media library
+murmur-review-loop	wpsite	Sends a page to a client for feedback and reads the replies
+activity-report-composer	wpsite	Writes a monthly client or activity report
+respira-woocommerce	woo	Manages products, categories and orders
+woocommerce-health-check	woo	Finds checkout and cart problems
+woo-agent-storefront	woo	Makes a store visible to AI shopping agents
+woo-catalog-perfection	woo	Fixes product data so AI can read the catalog
+woo-marketing-campaigns	woo	Plans a campaign and writes its copy
+woo-pricing-promotions	woo	Runs sales, coupons and repricing
+migrate-elementor-to-gutenberg	migrate	Elementor to blocks
+migrate-elementor-to-bricks	migrate	Elementor to Bricks
+migrate-elementor-to-breakdance	migrate	Elementor to Breakdance
+migrate-elementor-to-oxygen	migrate	Elementor to Oxygen
+migrate-divi-to-gutenberg	migrate	Divi to blocks
+migrate-divi-to-bricks	migrate	Divi to Bricks
+migrate-divi-to-breakdance	migrate	Divi to Breakdance
+migrate-oxygen-to-bricks	migrate	Oxygen to Bricks
+migrate-oxygen-to-breakdance	migrate	Oxygen to Breakdance
+migrate-wpbakery-to-gutenberg	migrate	WPBakery to blocks
+migrate-wpbakery-to-bricks	migrate	WPBakery to Bricks
+migrate-beaver-builder-to-gutenberg	migrate	Beaver Builder to blocks
+migrate-beaver-builder-to-bricks	migrate	Beaver Builder to Bricks
+migrate-brizy-to-gutenberg	migrate	Brizy to blocks
+migrate-thrive-architect-to-gutenberg	migrate	Thrive Architect to blocks
+migrate-visual-composer-to-gutenberg	migrate	Visual Composer to blocks
+global-3d-architectural-rules	blender	The house rules for all 3D work: no overlapping faces, exact CAD sizes
+blender-core	blender	Foundation for driving Blender by script or MCP
+blender-scene-setup	blender	Sets units, collections and naming like a studio
+blender-hardsurface-modeling	blender	Models props and hard-surface objects
+blender-geometry-nodes	blender	Builds Geometry Nodes setups
+blender-pbr-materials	blender	Makes physically correct materials
+blender-texturing	blender	Paints wear, grime and dust layers
+blender-texture-baking	blender	Bakes normal, AO and colour maps
+blender-retopology-uv	blender	Retopology and UV unwrapping
+blender-retopology	blender	Manual retopology guidance over MCP
+quad-retopology	blender	Clean quad meshes ready for animation
+blender-lighting-lookdev	blender	Studio, product and HDRI lighting with cameras
+blender-time-of-day	blender	Sky and sun for dawn, noon, sunset and night
+blender-rendering	blender	Cycles and EEVEE render settings
+blender-archviz	blender	Interior and exterior architecture renders
+blender-environment-kits	blender	Terrain and modular game environments
+blender-clothing	blender	Game clothing fitted to a body
+blender-export-pipelines	blender	Exports to Unity, Unreal, Roblox and glTF
+blender-pipeline-automation	blender	Batch jobs over many files without the UI
+blender-asset-qa	blender	Review gate for every mesh: z-fighting, loose parts, flipped faces
+blender-workflow-recipes	blender	Start-to-finish playbooks that chain the Blender skills
+wireframe-to-3d	blender	Turns 2D wireframe drawings into a 3D model
+gltf-material-uv-binding-audit	blender	Checks glTF textures have the UVs they need
+3d-modeling	art3d	Topology, UVs and game or film pipelines
+3d-games	art3d	3D game basics: rendering, physics, cameras
+game-art	art3d	Picks a visual style and asset pipeline
+concept-art	art3d	Concept art from first idea to final sheet
+environment-art	art3d	Modular game environments and visual storytelling
+lighting-design	art3d	Real-time and baked lighting for games
+texture-art	art3d	PBR and hand-painted textures
+voxel-art	art3d	Voxel models, palettes and animation
+art-consistency	art3d	Keeps characters and style the same across AI images
+shader-programming	art3d	Shaders in GLSL, HLSL and ShaderLab
+shader-programming-glsl	art3d	Efficient GLSL vertex and fragment shaders
+sculta	art3d	Makes and exports watertight 3D solids fast
+cad-skill	art3d	Designs parametric objects for 3D printing
+threejs-skills	art3d	3D scenes and effects with Three.js
+threejs-geometry	art3d	Three.js shapes, custom geometry and instancing
+threejs-materials	art3d	Three.js materials and shaders
+threejs-textures	art3d	Three.js textures, UVs and environment maps
+threejs-lighting	art3d	Three.js lights and shadows
+3d-web-experience	art3d	Web 3D with Three.js, React Three Fiber and Spline
+google-vids-production	art3d	Produces long videos in Google Vids
+nonica-revit-mcp	bim	Reads and edits a Revit model through Nonica MCP
+revit-element-query	bim	Finds elements by parameter
+revit-element-coloring	bim	Colours elements by parameter value
+revit-auto-dimension	bim	Adds dimensions to plans automatically
+revit-batch-material	bim	Changes materials in bulk for white-model renders
+revit-curtain-wall	bim	Designs curtain wall panel patterns
+revit-facade-generation	bim	Builds facade panels from a photo analysis
+revit-detect-clashes	bim	Finds pipe and structure clashes
+revit-dwg-beam-import	bim	Creates beams from DWG layers
+revit-dwg-column-import	bim	Creates columns from DWG layers
+revit-ifc-structural-sync	bim	Turns IFC structure into native Revit elements
+revit-finish-schedule-governance	bim	Keeps room finish schedules and codes in order
+revit-scale-drafting-width	bim	Scales table widths and row heights in drafting views
+revit-set-project-units	bim	Switches a project's display units
+revit-unjoin-geometry	bim	Unjoins geometry in bulk
+am-corner-guard	bim	Adds corner guards and tags to a finish plan
+am-family-tools	bim	Searches and works with Revit family files
+am-naming-standards	bim	Renames Revit items to a naming standard
+am-pyrevit-docs	bim	Looks up pyRevit docs before writing scripts
+am-revit2rhino	bim	Sends a Revit 3D view to Rhino
+am-rhino2revit	bim	Sends Rhino geometry to Revit
+am-rhino-layer-cleanup	bim	Tidies Rhino layers after a preview
+am-rhino-model-health	bim	Health report for a Rhino model
+am-autocad-draw	bim	Draws a dimensioned room plan as a DXF file
+rhino-setup	bim	Connects and checks Rhino 9
+rhino-agent-team	bim	Runs several agents on one Rhino model
+rhino-batch-image-export	bim	Exports many view images in one go
+rhino-bom	bim	Takes quantities from a Rhino model
+master-builder	arch	Thinks through a whole building project, land to handover
+architecture-knowledge	arch	Explains US practice terms, phases and contracts
+occupancy-calculator	arch	Calculates how many people a space can hold
+zoning-envelope	arch	Makes a 3D viewer of the zoning envelope
+spec-writer	arch	Drafts specification sections in CSI format
+ffe-spec-book	arch	Assembles an FF&E specification book
+product-cut-sheet	arch	Makes a one-product cut sheet from a PDF or URL
+drawing-quantity-extract	arch	Counts furniture or light fittings from drawings
+epd-compare	arch	Compares products on carbon and other impacts
+lighting-report-extract	arch	Checks numbers in lighting simulation reports
+studio	arch	Opens and configures an Arch Studio workspace
+remotion-create	video	Starts a new Remotion video project
+remotion-docs	video	Looks up Remotion docs before writing code
+remotion-elements	video	Builds Remotion scenes, text and shapes
+remotion-interactivity	video	Adds interactive controls to a video
+remotion-captions	video	Adds and styles captions
+remotion-multimedia	video	Works with audio, video and images in a video
+remotion-render	video	Renders videos from the command line or cloud
+remotion-studio	video	Uses the Remotion Studio preview
+remotion-saas	video	Makes product and SaaS videos
+remotion-license	video	Explains the Remotion license
+remotion-upgrade	video	Upgrades a Remotion project
+director	video	Plans and directs a short film or ad
+scriptwriting	video	Writes scripts for marketing videos
+explainer-video-guide	video	Plans an explainer video
+media-svd	video	Generates video from an image with Stable Video Diffusion
+voiceover-direction	video	Directs voice-over recording and tone
+sales-narrative	video	Builds a sales story and pitch flow
+pitch-pro	video	Builds a pitch deck structure
+threejs-fundamentals	art3d	Three.js scene, camera and renderer basics
+threejs-animation	art3d	Three.js animation and clips
+threejs-interaction	art3d	Clicks, drags and controls in Three.js
+threejs-loaders	art3d	Loads models and textures in Three.js
+threejs-shaders	art3d	Custom shaders in Three.js
+threejs-postprocessing	art3d	Bloom, depth of field and other effects
+threejs-performance	art3d	Makes Three.js scenes run faster
+threejs-asset-pipeline	art3d	Prepares models and textures for the web
+threejs-react-three-fiber	art3d	Three.js with React Three Fiber
+unreal-5-9	unreal	Unreal Engine 5.9 workflow and editor control
+ue5-mcp	unreal	Drives Unreal through its MCP server
+unreal-blueprints	unreal	Builds Unreal Blueprints
+unreal-cpp-gameplay	unreal	Writes Unreal C++ gameplay code
+unreal-enhanced-input	unreal	Sets up Enhanced Input
+unreal-behavior-trees	unreal	Builds AI with behavior trees
+unreal-niagara	unreal	Builds Niagara effects
+unreal-packaging	unreal	Packages an Unreal project
+unreal-archviz-skill-map	unreal	Maps which skill to use for archviz in Unreal
+ue5-interactive-archviz-app	unreal	Builds an interactive archviz app in Unreal
+web-3d-interactive-archviz	unreal	Builds an interactive archviz page for the web
+interior-design-archviz	unreal	Interior design for archviz scenes
+interior-design-expert	unreal	Interior design advice and room layouts
+fancy-yard-landscaper	unreal	Garden and yard design with plant lists
+photo-composition-critic	unreal	Critiques the framing of a render or photo
+plot-map-to-3d-cad	unreal	Turns a plot map into a 3D CAD base
+google-maps-platform	unreal	Uses Google Maps APIs in apps and scenes
+migrating-navsdk-7x-to-8x-android	unreal	Upgrades the Android Navigation SDK from 7.x to 8.x

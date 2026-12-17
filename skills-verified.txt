@@ -58,7 +58,7 @@ design  0d80e599ac3f42e1  CAUTION  review  Image scripts read GEMINI/ATLASCLOUD/
 design-system  5efa7bad5bafdd55  CAUTION  scan  SkillSpector static scan
 design-system-synthesizer  31b776f534978b0e  CAUTION  scan  SkillSpector static scan
 design-taste-frontend  1d4ff01c096e6051  CAUTION  review  Same content as taste-skill: headless Chrome screenshot scripts, no external transmission
-diagnosing-superpowers  7f07b04162a36ae5  CAUTION  scan  SkillSpector static scan
+diagnosing-superpowers  2d6b31954d9d4884  CAUTION  scan  SkillSpector static scan
 director  47bdb88d5562a5cc  CAUTION  scan  SkillSpector static scan
 dispatching-parallel-agents  62cea6b4ab440a6c  SAFE  scan  SkillSpector static scan
 do  90069bca76aecc23  SAFE  scan  SkillSpector static scan
@@ -67,7 +67,7 @@ drawing-quantity-extract  1c7326a5c2389687  SAFE  scan  SkillSpector static scan
 elementor  f754b018c8e977d8  CAUTION  scan  SkillSpector static scan
 environment-art  8c75f3bbe2b9feca  SAFE  scan  SkillSpector static scan
 epd-compare  565c47cdddaf74a1  SAFE  scan  SkillSpector static scan
-executing-plans  068e46aab72f8998  CAUTION  scan  SkillSpector static scan
+executing-plans  54eb8ef4e33d011d  CAUTION  scan  SkillSpector static scan
 explainer-video-guide  5e5b591e4b2f0863  SAFE  scan  SkillSpector static scan
 fancy-yard-landscaper  91370101e10d0ecb  APPROVE  review  Reviewed: only CRITICAL finding is the word hemlock (Canadian hemlock tree in a planting list); markdown only, no scripts or network. Approved by Fahim 10 Dec 2026.
 ffe-spec-book  b4216907469244ef  SAFE  scan  SkillSpector static scan
@@ -80,8 +80,9 @@ finishing-a-development-branch  61d35aceaeeabf24  SAFE  scan  SkillSpector stati
 forms-inputs-checkout  4f728532721d6682  SAFE  scan  SkillSpector static scan
 frontend-agent-skills  49987aa2cb3a5ed1  SAFE  scan  SkillSpector static scan
 game-art  ac9b900a863ef163  SAFE  scan  SkillSpector static scan
+global-3d-architectural-rules  d03fd63bc8aac095  SAFE  scan  SkillSpector static scan
 gltf-material-uv-binding-audit  70f0950f51ca5eda  SAFE  scan  SkillSpector static scan
-google-maps-platform  172b1ca25173e139  CAUTION  scan  SkillSpector static scan
+google-maps-platform  3ef4f880009afe7e  CAUTION  scan  SkillSpector static scan
 google-vids-production  1fbb6f6662a52c99  SAFE  scan  SkillSpector static scan
 handoff  a26d8b103b27550f  SAFE  scan  SkillSpector static scan
 how-it-works  b9c99e2fbea94785  SAFE  scan  SkillSpector static scan
@@ -105,33 +106,34 @@ lookdev-auto  8abab56695c5081a  SAFE  scan  SkillSpector static scan
 make-plan  b857238a71becb79  SAFE  scan  SkillSpector static scan
 master-builder  8b9864d4134d1159  CAUTION  scan  SkillSpector static scan
 media-svd  71a2773931c7aeaf  CAUTION  scan  SkillSpector static scan
-mem-search  01016af8258eabf7  SAFE  scan  SkillSpector static scan
-migrate-beaver-builder-to-bricks  f1044575856b9519  SAFE  scan  SkillSpector static scan
-migrate-beaver-builder-to-gutenberg  577c6ca9a0be32aa  SAFE  scan  SkillSpector static scan
-migrate-brizy-to-gutenberg  4a12f8b1be6bc3db  SAFE  scan  SkillSpector static scan
-migrate-divi-to-breakdance  28805c2af50a2cf8  SAFE  scan  SkillSpector static scan
-migrate-divi-to-bricks  20d54600c68df66f  SAFE  scan  SkillSpector static scan
-migrate-divi-to-gutenberg  6bd4734a4fd8ec9f  CAUTION  scan  SkillSpector static scan
-migrate-elementor-to-breakdance  8dec2eda900cfb1e  SAFE  scan  SkillSpector static scan
-migrate-elementor-to-bricks  27ce68220e11e885  SAFE  scan  SkillSpector static scan
-migrate-elementor-to-gutenberg  d3158a7fc1a60412  CAUTION  scan  SkillSpector static scan
-migrate-elementor-to-oxygen  eaa0f80892136f3d  SAFE  scan  SkillSpector static scan
-migrate-oxygen-to-breakdance  62c681cf5e2313ca  SAFE  scan  SkillSpector static scan
-migrate-oxygen-to-bricks  9f84e87f970e100c  SAFE  scan  SkillSpector static scan
-migrate-thrive-architect-to-gutenberg  a41ca87f3a515f0c  SAFE  scan  SkillSpector static scan
-migrate-visual-composer-to-gutenberg  097e271757786d58  SAFE  scan  SkillSpector static scan
-migrate-wpbakery-to-bricks  d6d17a1072cc0795  SAFE  scan  SkillSpector static scan
-migrate-wpbakery-to-gutenberg  59606f4402902983  CAUTION  scan  SkillSpector static scan
+mem-search  5714d64616c14266  SAFE  scan  SkillSpector static scan
+migrate-beaver-builder-to-bricks  8e9a20ad48543a62  SAFE  scan  SkillSpector static scan
+migrate-beaver-builder-to-gutenberg  0c62942593121859  SAFE  scan  SkillSpector static scan
+migrate-brizy-to-gutenberg  2041b9091db44af1  SAFE  scan  SkillSpector static scan
+migrate-divi-to-breakdance  5cc58d03021e3c1a  SAFE  scan  SkillSpector static scan
+migrate-divi-to-bricks  b17d2be23c805755  SAFE  scan  SkillSpector static scan
+migrate-divi-to-gutenberg  1763346fff9fb971  CAUTION  scan  SkillSpector static scan
+migrate-elementor-to-breakdance  96498c15ed97450e  SAFE  scan  SkillSpector static scan
+migrate-elementor-to-bricks  32c3cd60fcc92327  SAFE  scan  SkillSpector static scan
+migrate-elementor-to-gutenberg  e4eed92cde652218  CAUTION  scan  SkillSpector static scan
+migrate-elementor-to-oxygen  1b808ec892c85a05  SAFE  scan  SkillSpector static scan
+migrate-oxygen-to-breakdance  80abcf74593af717  SAFE  scan  SkillSpector static scan
+migrate-oxygen-to-bricks  2f558dabddf651fc  SAFE  scan  SkillSpector static scan
+migrate-thrive-architect-to-gutenberg  ff46b1727cf66cef  SAFE  scan  SkillSpector static scan
+migrate-visual-composer-to-gutenberg  0252c952bf724355  SAFE  scan  SkillSpector static scan
+migrate-wpbakery-to-bricks  7d9937ec4c28f4da  SAFE  scan  SkillSpector static scan
+migrate-wpbakery-to-gutenberg  e06ccf9340aaa112  CAUTION  scan  SkillSpector static scan
 migrating-navsdk-7x-to-8x-android  174712e089884627  SAFE  scan  SkillSpector static scan
-mobile-experience-report  f6b33f40b8a19203  SAFE  scan  SkillSpector static scan
-murmur-review-loop  688600ac9f45f037  SAFE  scan  SkillSpector static scan
+mobile-experience-report  9f95af79eb598582  SAFE  scan  SkillSpector static scan
+murmur-review-loop  f52ea8597c835a48  CAUTION  scan  SkillSpector static scan
 nonica-revit-mcp  6d2500cbe4c06e1b  SAFE  scan  SkillSpector static scan
+novamira  8ebd0836a7cafcda  SAFE  scan  SkillSpector static scan
 occupancy-calculator  ea28f664dc583081  SAFE  scan  SkillSpector static scan
-page-template-library  2fe98c546768782f  SAFE  scan  SkillSpector static scan
+page-template-library  cb9091e37bc83a85  SAFE  scan  SkillSpector static scan
 photo-composition-critic  4df1e6eca9068690  SAFE  scan  SkillSpector static scan
 pitch-pro  6d7bbf178d374986  SAFE  scan  SkillSpector static scan
 plot-map-to-3d-cad  d8747369104e2061  SAFE  scan  SkillSpector static scan
-pr-creator  4d7555781bbde772  SAFE  scan  SkillSpector static scan
+pr-creator  585e81dde8b82e7b  SAFE  scan  SkillSpector static scan
 prime-the-agent  f2469b7eadc39c82  SAFE  scan  SkillSpector static scan
 product-cut-sheet  67a877e5296356c0  SAFE  scan  SkillSpector static scan
 quad-retopology  c1422c3715029a34  SAFE  scan  SkillSpector static scan
@@ -147,7 +149,7 @@ remotion-render  1a84b63767164612  SAFE  scan  SkillSpector static scan
 remotion-saas  329af729e5298b49  SAFE  scan  SkillSpector static scan
 remotion-studio  ad9928f5b56a0274  SAFE  scan  SkillSpector static scan
 remotion-upgrade  683b2a1b1f23c17d  SAFE  scan  SkillSpector static scan
-requesting-code-review  f0e51793c1ca19a9  SAFE  scan  SkillSpector static scan
+requesting-code-review  b804bd99600b66d9  SAFE  scan  SkillSpector static scan
 respira-builder-edits  91c3538bf4a0bf01  SAFE  scan  SkillSpector static scan
 respira-setup-assistant  849f336913ac7e39  SAFE  scan  SkillSpector static scan
 respira-site-audit  03c02d316a1b9552  SAFE  scan  SkillSpector static scan
@@ -201,6 +203,7 @@ supabase  e559feec767b6b2e  APPROVE  review  Text-only skill from Supabase (MIT)
 supabase-postgres-best-practices  35fc91b01a833965  SAFE  scan  SkillSpector static scan
 systematic-debugging  04b984f3b53382ee  APPROVE  review  Docs only. Keychain/printenv lines are a debugging example; no scripts that act
 task-observer  9ebac0e08c7197ab  CAUTION  review  Reviewed with skill-inspector: no network; env hits are in a test validator; crontab/launchctl are read-only checks; writes logs and may offer scheduler/hook, user must decline or accept.
+task-orchestrator  651c48c585267a99  SAFE  scan  SkillSpector static scan
 taste-skill  90517c0237c147d0  CAUTION  review  Node scripts launch headless Chrome on 127.0.0.1 for screenshots/perf; flagged HTML comments are asset docs
 technical-debt-audit  9685ad202d223b34  SAFE  scan  SkillSpector static scan
 test-driven-development  95c46909a4d6a6e9  SAFE  scan  SkillSpector static scan
@@ -219,7 +222,7 @@ threejs-react-three-fiber  47308f3d88b28e5a  CAUTION  scan  SkillSpector static 
 threejs-shaders  d821b932a8964dad  SAFE  scan  SkillSpector static scan
 threejs-skills  1d46c1e0fe949a24  SAFE  scan  SkillSpector static scan
 threejs-textures  fbc26cd7f9bc6a00  SAFE  scan  SkillSpector static scan
-timeline-report  43d8ddd622d4c065  SAFE  scan  SkillSpector static scan
+timeline-report  94e36097f13aaf09  SAFE  scan  SkillSpector static scan
 ue5-interactive-archviz-app  7cf453b9c1ff748c  CAUTION  scan  SkillSpector static scan
 ue5-mcp  1bb6e530b028f5a1  SAFE  scan  SkillSpector static scan
 ui-ux-pro-max  ac5e90c15aeef7d8  CAUTION  review  Design data CSVs plus a font-catalog refresh script that needs GOOGLE_FONTS_API_KEY; hits are CSV text
@@ -232,8 +235,8 @@ unreal-cpp-gameplay  20bcfce4d495c1cf  SAFE  scan  SkillSpector static scan
 unreal-enhanced-input  2457a7a448b3c978  SAFE  scan  SkillSpector static scan
 unreal-niagara  4180bc56ca4945f7  SAFE  scan  SkillSpector static scan
 unreal-packaging  57aa58c7c849bdfd  SAFE  scan  SkillSpector static scan
-using-git-worktrees  4bdf014c762f50bf  SAFE  scan  SkillSpector static scan
-using-superpowers  2721b676d8f22ba6  CAUTION  scan  SkillSpector static scan
+using-git-worktrees  4f964b8b97c360e8  SAFE  scan  SkillSpector static scan
+using-superpowers  7ef04f44ad0b2677  CAUTION  scan  SkillSpector static scan
 ux-usability-foundations  34c40a2c90706ce4  SAFE  scan  SkillSpector static scan
 ux-writing-content-design  27c5c64c4dfad139  CAUTION  scan  SkillSpector static scan
 verification-before-completion  2e5c5f8225aa6e3e  SAFE  scan  SkillSpector static scan

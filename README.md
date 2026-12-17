@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Digimo Skills: 255 agent skills in 7 categories, one prompt, security-checked" width="100%">
+  <img src="docs/banner.svg" alt="Digimo Skills: 284 agent skills, one prompt, security-checked" width="100%">
 </p>
 
 # Digimo Skills
 
-255 skills for AI agents, sorted into 7 easy categories: software, design, WordPress, video, 3D, architecture and business. One prompt sets them up, and every skill is security-checked before it is installed.
+<!-- count -->284<!-- /count --> skills for AI agents: planning, code, design, WordPress, 3D and BIM. One prompt sets them up, and every skill is security-checked before it is installed.
 
-**Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Rules](#rules)
+**Contents:** [Quick Start](#quick-start) · [How to Use](#how-to-use) · [Task Orchestrator](#task-orchestrator) · [Skills](#skills) · [Commands](#commands) · [Security](#security) · [Folders](#folders)
 
 ---
 
@@ -38,7 +38,7 @@ Set up my agent skills from https://github.com/Digimo2020/Skills.
    message "chore: update upstream skills" and push to origin main. Otherwise skip this.
 7. Read ~/Skills/AGENTS.md and follow its rules in this session.
 8. Optional extras. Ask me before each one, and let me make the choices:
-   - Memory plugin (needed by the 8 memory skills): npx claude-mem install
+   - Memory plugin (needed by the memory skills): npx claude-mem install
    - Impeccable design hook: npx impeccable install
 9. Give me a short report in plain, simple English:
    - How many skills are set up, and which were added, updated or blocked
@@ -56,44 +56,59 @@ Set up my agent skills from https://github.com/Digimo2020/Skills.
 
 ## How to Use
 
-You don't need to remember skill names. Ask for what you want in normal words, and the agent picks the right skill. For example: *"Plan this feature"*, *"Fix this bug"*, *"Review my code"*, *"Make this page look better"*.
+Ask for what you want in normal words, and the agent picks the right skill: *"Plan this feature"*, *"Fix this bug"*, *"Review my code"*, *"Build this page in Elementor"*.
 
-To call a skill by name, type `/skill-name` in Claude Code (for example `/brainstorming`) or `$skill-name` in Codex.
+To call a skill by name, type `/skill-name` in Claude Code or `$skill-name` in Codex. Restart your AI tool after setup so it loads the new skills.
 
-Restart your AI tool after setup so it loads the new skills.
+---
+
+## Task Orchestrator
+
+<p align="center">
+  <img src="docs/task-orchestrator.svg" alt="Task Orchestrator: split, assign an expert skill, pick a model, check each task, check everything together" width="100%">
+</p>
+
+[`task-orchestrator`](skills/task-orchestrator/SKILL.md) is the global rule for every task with more than one step. It splits the work into small tasks, gives each one to the matching expert skill, picks a small, medium or large model for it, checks every small task, then checks the whole result together.
 
 ---
 
 ## Skills
 
 <p align="center">
-  <img src="docs/skill-groups.svg" alt="7 categories with 255 skills" width="100%">
+  <img src="docs/skill-groups.svg" alt="17 skill groups with 284 skills" width="100%">
 </p>
 
-**255 skills in 7 categories.** Pick a category, read one line, and just ask for what you want.
+Click a group to open its list.
 
-| | Category | Skills | What it is for | Try asking |
-|---|---|---:|---|---|
-| 💻 | [**Software & Coding**](#-software--coding-45) | 45 | Plan, build, test and review apps | *"Plan this feature"* |
-| 🎨 | [**Design & UI**](#-design--ui-18) | 18 | Make apps and pages look and feel great | *"Make this page look better"* |
-| 🌐 | [**WordPress & WooCommerce**](#-wordpress--woocommerce-90) | 90 | Build, move, fix and grow WordPress sites and shops | *"Move my Elementor site to Bricks"* |
-| 🎬 | [**Video & Film**](#-video--film-16) | 16 | Scripts, voice-over, motion graphics and video | *"Write a 60-second video script"* |
-| 🧊 | [**3D, Images & Art**](#-3d-images--art-43) | 43 | Blender, 3D models, textures and art | *"Model this chair in Blender"* |
-| 🏗️ | [**Architecture & Construction**](#-architecture--construction-40) | 40 | Revit, Rhino, CAD, BIM and building specs | *"Check this Revit model for clashes"* |
-| 💼 | [**Business & Writing**](#-business--writing-3) | 3 | Pitches, sales stories and natural writing | *"Help me pitch this to management"* |
+<!-- catalog:start -->
+| Group | Skills | Use it for |
+|---|---:|---|
+| [Plan & Build](#plan) | 16 | Plan, test, debug, verify |
+| [Spec Kit](#spec) | 10 | Spec before code |
+| [Review & Writing](#review) | 6 | Review, docs, PRs, copy |
+| [Memory](#memory) | 8 | Remember past work |
+| [Skill Tools & Data](#tools) | 5 | Find, check, Supabase |
+| [Design & UI](#design) | 13 | Styles, taste, polish |
+| [UX Debate](#ux) | 8 | Six expert viewpoints |
+| [WordPress Development](#wpdev) | 35 | Plugins, blocks, themes |
+| [WordPress Site Building](#wpsite) | 34 | Pages, audits, SEO |
+| [WooCommerce](#woo) | 6 | Products, sales, checkout |
+| [Builder Migrations](#migrate) | 16 | Move between page builders |
+| [Blender](#blender) | 23 | Model, texture, light, render |
+| [3D, Game Art & Web 3D](#art3d) | 29 | Three.js, shaders, CAD |
+| [Unreal & Archviz](#unreal) | 18 | Unreal, interiors, maps |
+| [Video, Voice & Pitch](#video) | 18 | Remotion, scripts, pitch |
+| [Revit, Rhino & CAD](#bim) | 28 | BIM automation |
+| [Architecture Practice](#arch) | 11 | Specs, codes, FF&E |
 
----
+<details id="plan">
+<summary><b>Plan & Build</b> (16)</summary>
 
-### 💻 Software & Coding (45)
-
-*Plan, build, test and review apps.*
-
-#### Superpowers (15)
-
-From [obra/superpowers](https://github.com/obra/superpowers). Build software step by step, with tests and checks.
+Task Orchestrator plus [Superpowers](https://github.com/obra/superpowers). Split the work, build it step by step, prove it works.
 
 | Skill | What it does |
 |---|---|
+| `task-orchestrator` | Splits any task into small tasks, picks the expert skill and model for each, checks each one, then checks the whole result |
 | `using-superpowers` | Shows the agent how to find and use skills |
 | `brainstorming` | Explores ideas before building |
 | `writing-plans` | Turns a task into a step-by-step plan |
@@ -110,7 +125,10 @@ From [obra/superpowers](https://github.com/obra/superpowers). Build software ste
 | `writing-skills` | Creates and tests new skills |
 | `diagnosing-superpowers` | Explains why a session went wrong |
 
-#### Spec Kit (10)
+</details>
+
+<details id="spec">
+<summary><b>Spec Kit</b> (10)</summary>
 
 From [github/spec-kit](https://github.com/github/spec-kit). Write the spec first, then build from it.
 
@@ -127,9 +145,12 @@ From [github/spec-kit](https://github.com/github/spec-kit). Write the spec first
 | `speckit-implement` | Builds from the tasks |
 | `speckit-converge` | Makes the build match the spec |
 
-#### Code Review (5)
+</details>
 
-From [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli).
+<details id="review">
+<summary><b>Review & Writing</b> (6)</summary>
+
+From [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli), plus our writing standard.
 
 | Skill | What it does |
 |---|---|
@@ -138,10 +159,14 @@ From [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli).
 | `string-reviewer` | Checks text users will see |
 | `docs-writer` | Writes and edits docs |
 | `pr-creator` | Opens pull requests |
+| `human-writing-standard` | Makes writing sound natural and human |
 
-#### Memory (Claude Mem) (8)
+</details>
 
-From [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem). Remembers your past sessions. Needs the plugin: `npx claude-mem install`.
+<details id="memory">
+<summary><b>Memory</b> (8)</summary>
+
+From [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem). Needs the plugin: `npx claude-mem install`.
 
 | Skill | What it does |
 |---|---|
@@ -154,45 +179,54 @@ From [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem). Remember
 | `timeline-report` | Writes the story of a project's history |
 | `knowledge-agent` | Builds a searchable knowledge base from memory |
 
-#### Skill Tools (3)
+</details>
+
+<details id="tools">
+<summary><b>Skill Tools & Data</b> (5)</summary>
+
+Find and vet skills ([vercel-labs](https://github.com/vercel-labs/skills), [NVIDIA](https://github.com/NVIDIA/SkillSpector), [rebelytics](https://github.com/rebelytics/one-skill-to-rule-them-all)) and work with [Supabase](https://github.com/supabase/agent-skills).
 
 | Skill | What it does |
 |---|---|
-| `find-skills` | Finds and installs new skills ([vercel-labs/skills](https://github.com/vercel-labs/skills)) |
-| `skill-inspector` | Checks a skill is safe before install ([NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)) |
-| `task-observer` | Learns from your corrections and improves skills ([rebelytics](https://github.com/rebelytics/one-skill-to-rule-them-all)) |
+| `find-skills` | Finds and installs new skills |
+| `skill-inspector` | Checks a skill is safe before install |
+| `task-observer` | Learns from your corrections and improves skills |
+| `supabase` | Supabase database, auth, storage, CLI and MCP, with a security checklist |
+| `supabase-postgres-best-practices` | Postgres rules for tables, migrations, row security and slow queries |
 
-#### Supabase (2)
+</details>
 
-From [supabase/agent-skills](https://github.com/supabase/agent-skills).
+<details id="design">
+<summary><b>Design & UI</b> (13)</summary>
 
-| Skill | What it does |
-|---|---|
-| `supabase` | Works with Supabase the current way: database, auth, storage, CLI and MCP, with a security checklist |
-| `supabase-postgres-best-practices` | Postgres rules for tables, migrations, row security, indexes and slow queries |
-
-#### Google Maps (2)
-
-From [googlemaps/agent-skills](https://github.com/googlemaps/agent-skills).
+[UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [Taste](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Agentation](https://github.com/benjitaylor/agentation), [Scroll World](https://github.com/oso95/scroll-world) and more.
 
 | Skill | What it does |
 |---|---|
-| `google-maps-platform` | Builds with Google Maps: maps, places, routes, 3D and Street View. Explains the free Demo Key |
-| `migrating-navsdk-7x-to-8x-android` | Upgrades an Android app from Navigation SDK 7 to 8 |
+| `ui-ux-pro-max` | Picks styles, colours and fonts for a UI |
+| `design` | Designs logos, layouts and visuals |
+| `design-system` | Builds design tokens and components |
+| `brand` | Sets brand voice and look |
+| `taste-skill` | Stops generic, template-looking UI |
+| `design-taste-frontend` | Same as taste-skill, under its second name |
+| `impeccable` | Designs, audits and polishes a frontend. Try `/impeccable audit` |
+| `agentation` | Click any part of your app to give feedback |
+| `agentation-self-driving` | Reviews a UI in a browser on its own |
+| `scroll-world` | Homepage where scrolling flies a camera through scenes (uses paid AI video) |
+| `color-palette-generator` | Makes an HTML colour palette with codes and contrast checks |
+| `lookdev` | Local studio with sliders to tune AI output by eye |
+| `lookdev-auto` | Lets a vision model rate variants and tune the look in a loop |
 
----
+</details>
 
-### 🎨 Design & UI (18)
-
-*Make apps and pages look and feel great.*
-
-#### UX Debate (8)
+<details id="ux">
+<summary><b>UX Debate</b> (8)</summary>
 
 From [hueyexe/frontend-agent-skills](https://github.com/hueyexe/frontend-agent-skills). Looks at a design from several expert angles.
 
 | Skill | What it does |
 |---|---|
-| `frontend-agent-skills` | Runs the debate and picks the best design |
+| `frontend-agent-skills` | Runs the UX debate and picks the best design |
 | `ux-usability-foundations` | Makes the UI easy to use |
 | `information-architecture-navigation` | Organises pages and menus |
 | `accessibility-inclusive-design` | Makes the UI work for everyone |
@@ -201,179 +235,326 @@ From [hueyexe/frontend-agent-skills](https://github.com/hueyexe/frontend-agent-s
 | `ui-visual-composition` | Fixes spacing, layout and hierarchy |
 | `ux-writing-content-design` | Writes clear button and screen text |
 
-#### UI/UX Pro Max (4)
+</details>
 
-From [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+<details id="wpdev">
+<summary><b>WordPress Development</b> (35)</summary>
 
-| Skill | What it does |
-|---|---|
-| `ui-ux-pro-max` | Picks styles, colours and fonts for a UI |
-| `design` | Designs logos, layouts and visuals |
-| `design-system` | Builds design tokens and components |
-| `brand` | Sets brand voice and look |
-
-#### Taste (2)
-
-From [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill).
+Code-level work on plugins, blocks, themes, REST and WP-CLI. Start with `wordpress-router`.
 
 | Skill | What it does |
 |---|---|
-| `taste-skill` | Stops generic, template-looking UI |
-| `design-taste-frontend` | Same idea, for frontend code |
-
-#### Agentation (2)
-
-From [benjitaylor/agentation](https://github.com/benjitaylor/agentation).
-
-| Skill | What it does |
-|---|---|
-| `agentation` | Click any part of your app to give feedback |
-| `agentation-self-driving` | Reviews a UI in a browser on its own |
-
-#### Impeccable (1)
-
-From [pbakaus/impeccable](https://github.com/pbakaus/impeccable).
-
-| Skill | What it does |
-|---|---|
-| `impeccable` | Designs, audits and polishes a frontend. Try `/impeccable audit` |
-
-#### Scroll World (1)
-
-From [oso95/scroll-world](https://github.com/oso95/scroll-world).
-
-| Skill | What it does |
-|---|---|
-| `scroll-world` | Builds a homepage where scrolling flies a camera through scenes. Uses paid AI video (Monid, Higgsfield) |
-
----
-
-### 🌐 WordPress & WooCommerce (90)
-
-*Build, move, fix and grow WordPress sites and shops.*
-
-From [WordPress/agent-skills](https://github.com/WordPress/agent-skills), `jorgerosal` and [respira-press/agent-skills-wordpress](https://github.com/respira-press/agent-skills-wordpress).
-
-| Group | Skills | What they do |
-|---|---|---|
-| **WordPress development** | 34 | Official WordPress skills: blocks, themes, plugins, REST API, WP-CLI, tests and performance |
-| **Page builders & migration** | 29 | Build pages and move sites between Elementor, Divi, Bricks, Breakdance, Oxygen, Gutenberg and more |
-| **Site care, SEO & content** | 20 | Audits, security, speed, SEO, brand voice, client reports and safe editing |
-| **WooCommerce** | 7 | Shop health, products, pricing, promotions and marketing |
-
-<details><summary><b>WordPress development</b>: all 34 skills</summary>
-
-`blueprint`, `custom-post-type-architect`, `jr-wp-block-development`, `jr-wp-wpcli-and-ops`, `wordpress-router`, `wp-abilities-api`, `wp-abilities-audit`, `wp-ability-development`, `wp-accessibility-review`, `wp-acf-and-content-modeling`, `wp-admin-ui-development`, `wp-block-development`, `wp-block-themes`, `wp-ci-cd-and-release-engineering`, `wp-env`, `wp-headless-and-wpgraphql`, `wp-interactivity-api`, `wp-migration-upgrade-review`, `wp-patterns`, `wp-performance-review`, `wp-phpstan`, `wp-phpstan-review`, `wp-playground`, `wp-playground-development`, `wp-plugin-development`, `wp-plugin-directory-guidelines`, `wp-project-triage`, `wp-rest-api`, `wp-rest-api-development`, `wp-site-audit-and-onboarding`, `wp-test-strategy`, `wp-theme-development`, `wp-wpcli-and-ops`, `wpds`
+| `wordpress-router` | Classifies a WordPress repo and points to the right skill |
+| `wp-project-triage` | Inspects a WordPress repo and reports what it is |
+| `wp-plugin-development` | Builds plugins: hooks, settings, security, release |
+| `wp-block-development` | Builds Gutenberg blocks |
+| `wp-block-themes` | Builds block themes with theme.json and templates |
+| `wp-theme-development` | Reviews theme code and block theme patterns |
+| `wp-patterns` | Creates and reviews block patterns |
+| `wp-interactivity-api` | Builds features with the Interactivity API |
+| `wp-rest-api` | Builds and debugs REST API routes |
+| `wp-rest-api-development` | Reviews custom REST routes and permissions |
+| `wp-abilities-api` | Works with the WordPress Abilities API |
+| `wp-ability-development` | Designs and reviews one ability's schema and behaviour |
+| `wp-abilities-audit` | Audits a plugin's REST surface and proposes abilities |
+| `wp-admin-ui-development` | Reviews admin pages, settings screens and notices |
+| `wpds` | Builds UI with the WordPress Design System |
+| `wp-acf-and-content-modeling` | Reviews ACF fields, post types and taxonomies |
+| `wp-headless-and-wpgraphql` | Reviews headless WordPress and WPGraphQL setups |
+| `wp-wpcli-and-ops` | Runs WP-CLI safely: search-replace, database, plugins |
+| `jr-wp-wpcli-and-ops` | Review-style checks for WP-CLI and operations |
+| `jr-wp-block-development` | Review-style checks for block editor code |
+| `wp-phpstan` | Sets up and fixes PHPStan in WordPress projects |
+| `wp-phpstan-review` | Reviews a PHPStan setup and baseline |
+| `wp-test-strategy` | Plans PHPUnit, integration and end-to-end tests |
+| `wp-ci-cd-and-release-engineering` | Reviews pipelines, builds and releases |
+| `wp-migration-upgrade-review` | Reviews database migrations and upgrade routines |
+| `wp-env` | Sets up a local site with wp-env |
+| `wp-playground` | Routes WordPress Playground work to the right skill |
+| `wp-playground-development` | Reviews Playground setups and Blueprints |
+| `blueprint` | Writes and validates Playground Blueprint JSON |
+| `wp-plugin-directory-guidelines` | Checks a plugin against WordPress.org rules |
+| `wp-accessibility-review` | Reviews themes, blocks and admin for accessibility |
+| `wp-performance-review` | Reviews WordPress PHP code for speed problems |
+| `wp-site-audit-and-onboarding` | Audits a site or repo you just inherited |
+| `wp-woocommerce-dev` | Reviews WooCommerce extension code |
+| `novamira` | Runs Novamira-enabled sites through its CLI |
 
 </details>
 
-<details><summary><b>Page builders & migration</b>: all 29 skills</summary>
+<details id="wpsite">
+<summary><b>WordPress Site Building</b> (34)</summary>
 
-`build-elementor-page`, `build-oxygen6-page`, `content-portability`, `elementor`, `figma-to-bricks`, `figma-to-divi`, `figma-to-elementor`, `figma-to-gutenberg`, `html-to-breakdance`, `html-to-bricks`, `html-to-page`, `migrate-beaver-builder-to-bricks`, `migrate-beaver-builder-to-gutenberg`, `migrate-brizy-to-gutenberg`, `migrate-divi-to-breakdance`, `migrate-divi-to-bricks`, `migrate-divi-to-gutenberg`, `migrate-elementor-to-breakdance`, `migrate-elementor-to-bricks`, `migrate-elementor-to-gutenberg`, `migrate-elementor-to-oxygen`, `migrate-oxygen-to-breakdance`, `migrate-oxygen-to-bricks`, `migrate-thrive-architect-to-gutenberg`, `migrate-visual-composer-to-gutenberg`, `migrate-wpbakery-to-bricks`, `migrate-wpbakery-to-gutenberg`, `page-template-library`, `respira-builder-edits`
+Build and edit live sites: Elementor, Figma or HTML to pages, audits and content. Most need the Respira MCP.
+
+| Skill | What it does |
+|---|---|
+| `elementor` | Builds and edits Elementor pages from the CLI on any site |
+| `build-elementor-page` | Builds an Elementor page from a brief or mockup |
+| `build-oxygen6-page` | Builds pages and templates on Oxygen 6 |
+| `figma-to-elementor` | Rebuilds a Figma frame in Elementor |
+| `figma-to-gutenberg` | Rebuilds a Figma frame in blocks |
+| `figma-to-bricks` | Rebuilds a Figma frame in Bricks |
+| `figma-to-divi` | Rebuilds a Figma frame in Divi |
+| `html-to-page` | Recreates a finished HTML page in any builder |
+| `html-to-bricks` | Converts HTML to Bricks |
+| `html-to-breakdance` | Converts HTML to Breakdance |
+| `respira-workflow` | Sets how to work on a site through Respira |
+| `respira-setup-assistant` | Sets up and fixes the Respira connection |
+| `respira-builder-edits` | Makes precise edits inside page-builder pages |
+| `respira-site-audit` | Scores a site for SEO, speed and accessibility |
+| `wordpress-editing-safety` | Safety rules for editing a live site |
+| `site-onboarding` | First connection to a site and what can be done on it |
+| `prime-the-agent` | Learns a site's builder, theme and plugins at session start |
+| `wordpress-site-dna` | Reports what is running on a site |
+| `art-direction` | Loads the site's saved art direction before any page build |
+| `design-system-synthesizer` | Extracts design tokens and a style guide from a site |
+| `brand-voice-synthesizer` | Extracts your brand voice from existing content |
+| `page-template-library` | Saves a page as a reusable template |
+| `custom-post-type-architect` | Creates custom post types like portfolio or events |
+| `content-portability` | Exports and backs up pages before editing |
+| `internal-link-builder` | Builds internal links and fixes orphaned pages |
+| `seo-aeo-amplifier` | Audits search and AI-answer visibility |
+| `conversion-audit` | Finds what is hurting conversion |
+| `mobile-experience-report` | Finds layout problems on phones |
+| `stale-content-detector` | Finds old content to refresh or archive |
+| `technical-debt-audit` | Finds unused plugins and orphaned shortcodes |
+| `wordpress-security-review` | Checks a site for vulnerabilities and hacks |
+| `wordpress-ai-image-optimizer` | Audits and compresses the media library |
+| `murmur-review-loop` | Sends a page to a client for feedback and reads the replies |
+| `activity-report-composer` | Writes a monthly client or activity report |
 
 </details>
 
-<details><summary><b>Site care, SEO & content</b>: all 20 skills</summary>
+<details id="woo">
+<summary><b>WooCommerce</b> (6)</summary>
 
-`activity-report-composer`, `art-direction`, `brand-voice-synthesizer`, `conversion-audit`, `design-system-synthesizer`, `internal-link-builder`, `mobile-experience-report`, `murmur-review-loop`, `prime-the-agent`, `respira-setup-assistant`, `respira-site-audit`, `respira-workflow`, `seo-aeo-amplifier`, `site-onboarding`, `stale-content-detector`, `technical-debt-audit`, `wordpress-ai-image-optimizer`, `wordpress-editing-safety`, `wordpress-security-review`, `wordpress-site-dna`
+Run a store: catalog, pricing, campaigns and health checks.
+
+| Skill | What it does |
+|---|---|
+| `respira-woocommerce` | Manages products, categories and orders |
+| `woocommerce-health-check` | Finds checkout and cart problems |
+| `woo-agent-storefront` | Makes a store visible to AI shopping agents |
+| `woo-catalog-perfection` | Fixes product data so AI can read the catalog |
+| `woo-marketing-campaigns` | Plans a campaign and writes its copy |
+| `woo-pricing-promotions` | Runs sales, coupons and repricing |
 
 </details>
 
-<details><summary><b>WooCommerce</b>: all 7 skills</summary>
+<details id="migrate">
+<summary><b>Builder Migrations</b> (16)</summary>
 
-`respira-woocommerce`, `woo-agent-storefront`, `woo-catalog-perfection`, `woo-marketing-campaigns`, `woo-pricing-promotions`, `woocommerce-health-check`, `wp-woocommerce-dev`
+Move a site from one page builder to another. Each skill is named `migrate-<from>-to-<to>`.
+
+| Skill | What it does |
+|---|---|
+| `migrate-elementor-to-gutenberg` | Elementor to blocks |
+| `migrate-elementor-to-bricks` | Elementor to Bricks |
+| `migrate-elementor-to-breakdance` | Elementor to Breakdance |
+| `migrate-elementor-to-oxygen` | Elementor to Oxygen |
+| `migrate-divi-to-gutenberg` | Divi to blocks |
+| `migrate-divi-to-bricks` | Divi to Bricks |
+| `migrate-divi-to-breakdance` | Divi to Breakdance |
+| `migrate-oxygen-to-bricks` | Oxygen to Bricks |
+| `migrate-oxygen-to-breakdance` | Oxygen to Breakdance |
+| `migrate-wpbakery-to-gutenberg` | WPBakery to blocks |
+| `migrate-wpbakery-to-bricks` | WPBakery to Bricks |
+| `migrate-beaver-builder-to-gutenberg` | Beaver Builder to blocks |
+| `migrate-beaver-builder-to-bricks` | Beaver Builder to Bricks |
+| `migrate-brizy-to-gutenberg` | Brizy to blocks |
+| `migrate-thrive-architect-to-gutenberg` | Thrive Architect to blocks |
+| `migrate-visual-composer-to-gutenberg` | Visual Composer to blocks |
 
 </details>
 
----
+<details id="blender">
+<summary><b>Blender</b> (23)</summary>
 
-### 🎬 Video & Film (16)
-
-*Scripts, voice-over, motion graphics and video.*
-
-#### Video & Motion Graphics: Remotion (11)
-
-From [remotion-dev/skills](https://github.com/remotion-dev/skills). Remotion is free for individuals and companies of up to 3 people; larger companies need a Remotion Company License.
+Blender 5.x by script or MCP. Start with `global-3d-architectural-rules` and `blender-core`.
 
 | Skill | What it does |
 |---|---|
-| `remotion-create`, `remotion-studio`, `remotion-render`, `remotion-upgrade` | Start a Remotion video project, preview it, render it, and keep it up to date |
-| `remotion-captions`, `remotion-elements`, `remotion-multimedia`, `remotion-interactivity` | Captions, ready-made animated elements, audio and video, and interactive videos |
-| `remotion-saas`, `remotion-docs`, `remotion-license` | Product and SaaS videos, Remotion docs lookup, and licence answers |
-
-`remotion-best-practices`, `remotion-maps` and `remotion-markup` are tracked in `skills-sources.txt` but were blocked by the security scan. They wait in `quarantine/` until they are reviewed with `skill-inspector`.
-
-#### Film, Script & Voice-over (5)
-
-| Skill | What it does |
-|---|---|
-| `director` | Thinks like a film director: locks the idea and script first, then plans shots, camera, light and sound ([hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills)) |
-| `scriptwriting` | Writes video scripts and storyboards: hook, problem, solution, proof, one clear ask ([gtmagents/gtm-agents](https://github.com/gtmagents/gtm-agents)) |
-| `explainer-video-guide` | Plans explainer videos: script formulas, pacing, scenes, voice-over and music ([inference-sh/skills](https://github.com/inference-sh/skills)) |
-| `voiceover-direction` | Directs a voice-over: tone, pace, emotion and emphasis ([guia-matthieu/clawfu-skills](https://github.com/guia-matthieu/clawfu-skills)) |
-| `media-svd` | Makes AI video clips with free, open-source models. Needs a strong graphics card ([damionrashford/media-os](https://github.com/damionrashford/media-os)) |
-
----
-
-### 🧊 3D, Images & Art (43)
-
-*Blender, 3D models, textures and art.*
-
-<details><summary><b>3D Modeling, Blender & Quad Topology</b>: see all 43 skills</summary>
-
-From `EL4CTEO/blender-skills`, `MushroomFleet/BlenderRetopology-Skill`, `RobLe3/cc-blender-skill`, `omer-metin`, and Three.js/WebGL libraries.
-
-| Skill | What it does |
-|---|---|
-| `blender-core`, `blender-archviz`, `blender-hardsurface-modeling` | Core Blender 5.x API, archviz scenes, and subdiv/bevel modeling rules |
-| `blender-retopology`, `blender-retopology-uv`, `quad-retopology`, `wireframe-to-3d` | Clean 100% quad edge-flow retopology and UV unwrapping |
-| `blender-pbr-materials`, `blender-texturing`, `blender-texture-baking`, `texture-art` | Organic PBR shaders, EEVEE/Cycles textures, and normal/AO baking |
-| `blender-lighting-lookdev`, `blender-rendering`, `blender-time-of-day`, `blender-asset-qa` | Physical studio/sun lighting, lookdev, rendering, and mesh QA |
-| `blender-clothing`, `blender-environment-kits`, `blender-export-pipelines`, `blender-geometry-nodes`, `blender-pipeline-automation`, `blender-scene-setup`, `blender-workflow-recipes` | Specialized Blender modeling, instancing, export, and automation recipes |
-| `3d-modeling`, `3d-games`, `3d-web-experience`, `game-art`, `environment-art`, `lighting-design`, `voxel-art`, `concept-art`, `art-consistency` | Production 3D modeling, environment art, lighting, and visual consistency |
-| `threejs-skills`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, `shader-programming`, `shader-programming-glsl`, `gltf-material-uv-binding-audit`, `lookdev`, `lookdev-auto`, `color-palette-generator` | Real-time Three.js, GLSL shaders, interactive lookdev studios, and glTF checks |
-| `sculta` | Builds, checks and exports watertight 3D models in milliseconds |
+| `global-3d-architectural-rules` | The house rules for all 3D work: no overlapping faces, exact CAD sizes |
+| `blender-core` | Foundation for driving Blender by script or MCP |
+| `blender-scene-setup` | Sets units, collections and naming like a studio |
+| `blender-hardsurface-modeling` | Models props and hard-surface objects |
+| `blender-geometry-nodes` | Builds Geometry Nodes setups |
+| `blender-pbr-materials` | Makes physically correct materials |
+| `blender-texturing` | Paints wear, grime and dust layers |
+| `blender-texture-baking` | Bakes normal, AO and colour maps |
+| `blender-retopology-uv` | Retopology and UV unwrapping |
+| `blender-retopology` | Manual retopology guidance over MCP |
+| `quad-retopology` | Clean quad meshes ready for animation |
+| `blender-lighting-lookdev` | Studio, product and HDRI lighting with cameras |
+| `blender-time-of-day` | Sky and sun for dawn, noon, sunset and night |
+| `blender-rendering` | Cycles and EEVEE render settings |
+| `blender-archviz` | Interior and exterior architecture renders |
+| `blender-environment-kits` | Terrain and modular game environments |
+| `blender-clothing` | Game clothing fitted to a body |
+| `blender-export-pipelines` | Exports to Unity, Unreal, Roblox and glTF |
+| `blender-pipeline-automation` | Batch jobs over many files without the UI |
+| `blender-asset-qa` | Review gate for every mesh: z-fighting, loose parts, flipped faces |
+| `blender-workflow-recipes` | Start-to-finish playbooks that chain the Blender skills |
+| `wireframe-to-3d` | Turns 2D wireframe drawings into a 3D model |
+| `gltf-material-uv-binding-audit` | Checks glTF textures have the UVs they need |
 
 </details>
 
----
+<details id="art3d">
+<summary><b>3D, Game Art & Web 3D</b> (29)</summary>
 
-### 🏗️ Architecture & Construction (40)
-
-*Revit, Rhino, CAD, BIM and building specs.*
-
-<details><summary><b>Architecture, Revit, Rhino & CAD</b>: see all 40 skills</summary>
-
-From `AlpacaLabsLLC/skills-for-architects`, `zsenarchitect/archi-magic`, `ProfRino/Nonica-Revit-MCP-Skill`, `shuotao/REVIT_MCP_study`, `ibuilder/master-builder`, and `flowful-ai/cad-skill`.
+Game art, shaders, 3D printing and Three.js for the web.
 
 | Skill | What it does |
 |---|---|
-| `master-builder`, `architecture-knowledge`, `spec-writer`, `zoning-envelope` | Full-lifecycle building design, architectural practice, specs, and zoning |
-| `am-autocad-draw`, `am-corner-guard`, `am-family-tools`, `am-naming-standards`, `am-pyrevit-docs`, `am-revit2rhino`, `am-rhino2revit`, `am-rhino-layer-cleanup`, `am-rhino-model-health` | Safe Revit/Rhino/CAD interoperability, audits, and drawing standards |
-| `nonica-revit-mcp`, `revit-auto-dimension`, `revit-batch-material`, `revit-curtain-wall`, `revit-detect-clashes`, `revit-dwg-beam-import`, `revit-dwg-column-import`, `revit-element-coloring`, `revit-element-query`, `revit-facade-generation`, `revit-finish-schedule-governance`, `revit-ifc-structural-sync`, `revit-scale-drafting-width`, `revit-set-project-units`, `revit-unjoin-geometry` | Revit MCP BIM modeling, DWG/IFC structural sync, clashes, and finishes |
-| `rhino-agent-team`, `rhino-batch-image-export`, `rhino-bom`, `rhino-setup` | Rhino 9 multi-agent modeling, BOM takeoffs, and image exports |
-| `cad-skill`, `drawing-quantity-extract`, `epd-compare`, `ffe-spec-book`, `lighting-report-extract`, `occupancy-calculator`, `product-cut-sheet`, `studio` | Parametric 3D printing/CAD, quantity takeoffs, FF&E spec books, and compliance |
+| `3d-modeling` | Topology, UVs and game or film pipelines |
+| `3d-games` | 3D game basics: rendering, physics, cameras |
+| `game-art` | Picks a visual style and asset pipeline |
+| `concept-art` | Concept art from first idea to final sheet |
+| `environment-art` | Modular game environments and visual storytelling |
+| `lighting-design` | Real-time and baked lighting for games |
+| `texture-art` | PBR and hand-painted textures |
+| `voxel-art` | Voxel models, palettes and animation |
+| `art-consistency` | Keeps characters and style the same across AI images |
+| `shader-programming` | Shaders in GLSL, HLSL and ShaderLab |
+| `shader-programming-glsl` | Efficient GLSL vertex and fragment shaders |
+| `sculta` | Makes and exports watertight 3D solids fast |
+| `cad-skill` | Designs parametric objects for 3D printing |
+| `threejs-skills` | 3D scenes and effects with Three.js |
+| `threejs-geometry` | Three.js shapes, custom geometry and instancing |
+| `threejs-materials` | Three.js materials and shaders |
+| `threejs-textures` | Three.js textures, UVs and environment maps |
+| `threejs-lighting` | Three.js lights and shadows |
+| `3d-web-experience` | Web 3D with Three.js, React Three Fiber and Spline |
+| `google-vids-production` | Produces long videos in Google Vids |
+| `threejs-fundamentals` | Three.js scene, camera and renderer basics |
+| `threejs-animation` | Three.js animation and clips |
+| `threejs-interaction` | Clicks, drags and controls in Three.js |
+| `threejs-loaders` | Loads models and textures in Three.js |
+| `threejs-shaders` | Custom shaders in Three.js |
+| `threejs-postprocessing` | Bloom, depth of field and other effects |
+| `threejs-performance` | Makes Three.js scenes run faster |
+| `threejs-asset-pipeline` | Prepares models and textures for the web |
+| `threejs-react-three-fiber` | Three.js with React Three Fiber |
 
 </details>
 
----
+<details id="unreal">
+<summary><b>Unreal & Archviz</b> (18)</summary>
 
-### 💼 Business & Writing (3)
-
-*Pitches, sales stories and natural writing.*
-
-#### Pitch & Business Development (2)
+Interactive architecture visuals in Unreal and on the web, plus interior and landscape design and Google Maps.
 
 | Skill | What it does |
 |---|---|
-| `sales-narrative` | Builds a pitch story in 8 steps, based on April Dunford's *Sales Pitch* ([guia-matthieu/clawfu-skills](https://github.com/guia-matthieu/clawfu-skills)) |
-| `pitch-pro` | Coaches pitches: elevator pitch, objections and follow-ups ([dvcrn/openclaw-skills-marketplace](https://github.com/dvcrn/openclaw-skills-marketplace)) |
+| `unreal-5-9` | Unreal Engine 5.9 workflow and editor control |
+| `ue5-mcp` | Drives Unreal through its MCP server |
+| `unreal-blueprints` | Builds Unreal Blueprints |
+| `unreal-cpp-gameplay` | Writes Unreal C++ gameplay code |
+| `unreal-enhanced-input` | Sets up Enhanced Input |
+| `unreal-behavior-trees` | Builds AI with behavior trees |
+| `unreal-niagara` | Builds Niagara effects |
+| `unreal-packaging` | Packages an Unreal project |
+| `unreal-archviz-skill-map` | Maps which skill to use for archviz in Unreal |
+| `ue5-interactive-archviz-app` | Builds an interactive archviz app in Unreal |
+| `web-3d-interactive-archviz` | Builds an interactive archviz page for the web |
+| `interior-design-archviz` | Interior design for archviz scenes |
+| `interior-design-expert` | Interior design advice and room layouts |
+| `fancy-yard-landscaper` | Garden and yard design with plant lists |
+| `photo-composition-critic` | Critiques the framing of a render or photo |
+| `plot-map-to-3d-cad` | Turns a plot map into a 3D CAD base |
+| `google-maps-platform` | Uses Google Maps APIs in apps and scenes |
+| `migrating-navsdk-7x-to-8x-android` | Upgrades the Android Navigation SDK from 7.x to 8.x |
 
-#### Writing (1)
+</details>
+
+<details id="video">
+<summary><b>Video, Voice & Pitch</b> (18)</summary>
+
+Make videos in code with [Remotion](https://github.com/remotion-dev/skills), then script, voice and pitch them.
 
 | Skill | What it does |
 |---|---|
-| `human-writing-standard` | Makes writing sound natural and human |
+| `remotion-create` | Starts a new Remotion video project |
+| `remotion-docs` | Looks up Remotion docs before writing code |
+| `remotion-elements` | Builds Remotion scenes, text and shapes |
+| `remotion-interactivity` | Adds interactive controls to a video |
+| `remotion-captions` | Adds and styles captions |
+| `remotion-multimedia` | Works with audio, video and images in a video |
+| `remotion-render` | Renders videos from the command line or cloud |
+| `remotion-studio` | Uses the Remotion Studio preview |
+| `remotion-saas` | Makes product and SaaS videos |
+| `remotion-license` | Explains the Remotion license |
+| `remotion-upgrade` | Upgrades a Remotion project |
+| `director` | Plans and directs a short film or ad |
+| `scriptwriting` | Writes scripts for marketing videos |
+| `explainer-video-guide` | Plans an explainer video |
+| `media-svd` | Generates video from an image with Stable Video Diffusion |
+| `voiceover-direction` | Directs voice-over recording and tone |
+| `sales-narrative` | Builds a sales story and pitch flow |
+| `pitch-pro` | Builds a pitch deck structure |
+
+</details>
+
+<details id="bim">
+<summary><b>Revit, Rhino & CAD</b> (28)</summary>
+
+Automate Revit, Rhino and AutoCAD through their MCP tools. Some skills are written in Chinese.
+
+| Skill | What it does |
+|---|---|
+| `nonica-revit-mcp` | Reads and edits a Revit model through Nonica MCP |
+| `revit-element-query` | Finds elements by parameter |
+| `revit-element-coloring` | Colours elements by parameter value |
+| `revit-auto-dimension` | Adds dimensions to plans automatically |
+| `revit-batch-material` | Changes materials in bulk for white-model renders |
+| `revit-curtain-wall` | Designs curtain wall panel patterns |
+| `revit-facade-generation` | Builds facade panels from a photo analysis |
+| `revit-detect-clashes` | Finds pipe and structure clashes |
+| `revit-dwg-beam-import` | Creates beams from DWG layers |
+| `revit-dwg-column-import` | Creates columns from DWG layers |
+| `revit-ifc-structural-sync` | Turns IFC structure into native Revit elements |
+| `revit-finish-schedule-governance` | Keeps room finish schedules and codes in order |
+| `revit-scale-drafting-width` | Scales table widths and row heights in drafting views |
+| `revit-set-project-units` | Switches a project's display units |
+| `revit-unjoin-geometry` | Unjoins geometry in bulk |
+| `am-corner-guard` | Adds corner guards and tags to a finish plan |
+| `am-family-tools` | Searches and works with Revit family files |
+| `am-naming-standards` | Renames Revit items to a naming standard |
+| `am-pyrevit-docs` | Looks up pyRevit docs before writing scripts |
+| `am-revit2rhino` | Sends a Revit 3D view to Rhino |
+| `am-rhino2revit` | Sends Rhino geometry to Revit |
+| `am-rhino-layer-cleanup` | Tidies Rhino layers after a preview |
+| `am-rhino-model-health` | Health report for a Rhino model |
+| `am-autocad-draw` | Draws a dimensioned room plan as a DXF file |
+| `rhino-setup` | Connects and checks Rhino 9 |
+| `rhino-agent-team` | Runs several agents on one Rhino model |
+| `rhino-batch-image-export` | Exports many view images in one go |
+| `rhino-bom` | Takes quantities from a Rhino model |
+
+</details>
+
+<details id="arch">
+<summary><b>Architecture Practice</b> (11)</summary>
+
+Office work for architects: specs, occupancy, zoning, cut sheets and quantities.
+
+| Skill | What it does |
+|---|---|
+| `master-builder` | Thinks through a whole building project, land to handover |
+| `architecture-knowledge` | Explains US practice terms, phases and contracts |
+| `occupancy-calculator` | Calculates how many people a space can hold |
+| `zoning-envelope` | Makes a 3D viewer of the zoning envelope |
+| `spec-writer` | Drafts specification sections in CSI format |
+| `ffe-spec-book` | Assembles an FF&E specification book |
+| `product-cut-sheet` | Makes a one-product cut sheet from a PDF or URL |
+| `drawing-quantity-extract` | Counts furniture or light fittings from drawings |
+| `epd-compare` | Compares products on carbon and other impacts |
+| `lighting-report-extract` | Checks numbers in lighting simulation reports |
+| `studio` | Opens and configures an Arch Studio workspace |
+
+</details>
+<!-- catalog:end -->
 
 ---
 
@@ -388,7 +569,9 @@ From `AlpacaLabsLLC/skills-for-architects`, `zsenarchitect/archi-magic`, `ProfRi
 | `./scripts/skills.sh approve <skill> <APPROVE\|CAUTION> "<reason>"` | Allow a blocked skill after review |
 | `./scripts/skills.sh remove <skill>` | Delete a skill everywhere |
 
-**Add a skill:** add a line to [`skills-sources.txt`](skills-sources.txt) (`owner/repo  path/to/skill`), then run `sync`. For your own skill, put its folder in `skills/` and run `install`.
+| `python3 scripts/build-catalog.py` | Rebuild the skill lists and images on this page |
+
+**Add a skill:** add a line to [`skills-sources.txt`](skills-sources.txt) (`owner/repo  path/to/skill`), then run `sync`. For your own skill, put its folder in `skills/` and run `install`. Then add one line to [`skills-catalog.tsv`](skills-catalog.tsv) and run `build-catalog.py`.
 
 Skills are installed into `~/.claude/skills` (Claude Code), `~/.agents/skills` (Codex), `~/.gemini/skills` (Gemini CLI) and `~/.gemini/antigravity/skills` (Antigravity).
 
@@ -405,16 +588,18 @@ Every skill is scanned with [NVIDIA SkillSpector](https://github.com/NVIDIA/Skil
 
 ---
 
-## Rules
+## Folders
 
-[`AGENTS.md`](AGENTS.md) holds the rules every agent follows here: plan before coding, test first, check the work before calling it done, and the UI/UX standards.
+[`AGENTS.md`](AGENTS.md) holds the rules every agent follows here: use the Task Orchestrator, plan before coding, test first, check the work before calling it done, and the UI/UX standards.
 
 | Path | What's there |
 |---|---|
 | `skills/` | Every skill, one folder each |
 | `.agents/skills/` | Copy of `skills/` for tools that read `.agents/skills` |
+| `skills-catalog.tsv` | Group and one-line summary for each skill |
 | `skills-sources.txt` | Where each tracked skill comes from |
 | `skills-verified.txt` | Security result for each skill |
-| `scripts/skills.sh` | The setup script |
+| `scripts/` | `skills.sh` (setup) and `build-catalog.py` (this page's lists) |
 | `docs/` | Images for this page |
+| `quarantine/` | Blocked skills waiting for review (not committed) |
 | `AGENTS.md` | Rules for all agents |
