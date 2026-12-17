@@ -4,6 +4,18 @@ These rules apply globally across all sessions, projects, application creation, 
 
 ---
 
+## 0. Global Rule: Task Orchestrator (applies to every task)
+**For any task with more than one step, load the `task-orchestrator` skill first and follow it:**
+1. **Split** the task into small tasks, each with one outcome and one pass/fail check.
+2. **Assign** each small task to the matching expert skill.
+3. **Pick the model** for each small task: small for lookups, medium for normal work, large for hard problems and the final check.
+4. **Check every small task** on its own before moving on.
+5. **Check everything together** against the original request before reporting.
+
+Skip it only for a single small action. It adds to the rules below and never replaces them.
+
+---
+
 ## 1. Core Mandate: Superpowers First
 **Whenever creating or modifying any apps, features, components, or software, ALWAYS start with Superpowers first before writing code:**
 - **Brainstorm First (`brainstorming`)**: Explore design alternatives, clarify intent, evaluate edge cases and trade-offs.
