@@ -66,7 +66,8 @@ drawing-quantity-extract  1c7326a5c2389687  SAFE  scan  SkillSpector static scan
 elementor  f754b018c8e977d8  CAUTION  scan  SkillSpector static scan
 environment-art  8c75f3bbe2b9feca  SAFE  scan  SkillSpector static scan
 epd-compare  565c47cdddaf74a1  SAFE  scan  SkillSpector static scan
-executing-plans  54eb8ef4e33d011d  CAUTION  scan  SkillSpector static scan
+executing-plans  068e46aab72f8998  CAUTION  scan  SkillSpector static scan
+fancy-yard-landscaper  91370101e10d0ecb  APPROVE  review  Reviewed: only CRITICAL finding is the word hemlock (Canadian hemlock tree in a planting list); markdown only, no scripts or network. Approved by Fahim 10 Dec 2026.
 ffe-spec-book  b4216907469244ef  SAFE  scan  SkillSpector static scan
 figma-to-bricks  7a5efdefe55e729d  SAFE  scan  SkillSpector static scan
 figma-to-divi  19919b3096c30df9  SAFE  scan  SkillSpector static scan
@@ -78,6 +79,7 @@ forms-inputs-checkout  4f728532721d6682  SAFE  scan  SkillSpector static scan
 frontend-agent-skills  49987aa2cb3a5ed1  SAFE  scan  SkillSpector static scan
 game-art  ac9b900a863ef163  SAFE  scan  SkillSpector static scan
 gltf-material-uv-binding-audit  70f0950f51ca5eda  SAFE  scan  SkillSpector static scan
+google-maps-platform  3ef4f880009afe7e  CAUTION  scan  SkillSpector static scan
 google-vids-production  1fbb6f6662a52c99  SAFE  scan  SkillSpector static scan
 handoff  a26d8b103b27550f  SAFE  scan  SkillSpector static scan
 how-it-works  b9c99e2fbea94785  SAFE  scan  SkillSpector static scan
@@ -88,6 +90,8 @@ human-writing-standard  470ab4d4238cc098  SAFE  scan  SkillSpector static scan
 impeccable  f35ffcbe05444108  CAUTION  review  Reviewed with skill-inspector: HIGH findings are false positives; localhost-only browser helper; launcher downloads a checksum-verified GitHub release binary (not reviewable); npx not pinned.
 information-architecture-navigation  5ded0e8d80350a67  SAFE  scan  SkillSpector static scan
 interaction-patterns-components  98dd5b2618545f9b  SAFE  scan  SkillSpector static scan
+interior-design-archviz  64dd21ed0e0709de  CAUTION  scan  SkillSpector static scan
+interior-design-expert  f7ab637d5e1fa685  SAFE  scan  SkillSpector static scan
 internal-link-builder  970c97ab38b7bf57  SAFE  scan  SkillSpector static scan
 jr-wp-block-development  e645eb15b6f24f98  CAUTION  scan  SkillSpector static scan
 jr-wp-wpcli-and-ops  4ed2210d81ae4c15  CAUTION  scan  SkillSpector static scan
@@ -120,7 +124,9 @@ murmur-review-loop  f52ea8597c835a48  CAUTION  scan  SkillSpector static scan
 nonica-revit-mcp  6d2500cbe4c06e1b  SAFE  scan  SkillSpector static scan
 occupancy-calculator  ea28f664dc583081  SAFE  scan  SkillSpector static scan
 page-template-library  cb9091e37bc83a85  SAFE  scan  SkillSpector static scan
-pr-creator  585e81dde8b82e7b  SAFE  scan  SkillSpector static scan
+photo-composition-critic  4df1e6eca9068690  SAFE  scan  SkillSpector static scan
+plot-map-to-3d-cad  d8747369104e2061  SAFE  scan  SkillSpector static scan
+pr-creator  4d7555781bbde772  SAFE  scan  SkillSpector static scan
 prime-the-agent  f2469b7eadc39c82  SAFE  scan  SkillSpector static scan
 product-cut-sheet  67a877e5296356c0  SAFE  scan  SkillSpector static scan
 quad-retopology  c1422c3715029a34  SAFE  scan  SkillSpector static scan
@@ -181,20 +187,40 @@ taste-skill  90517c0237c147d0  CAUTION  review  Node scripts launch headless Chr
 technical-debt-audit  9685ad202d223b34  SAFE  scan  SkillSpector static scan
 test-driven-development  95c46909a4d6a6e9  SAFE  scan  SkillSpector static scan
 texture-art  fd9be2a77843c55a  SAFE  scan  SkillSpector static scan
+threejs-animation  bc5dc2bc2a5aa121  SAFE  scan  SkillSpector static scan
+threejs-asset-pipeline  e8460e25bf8c087a  SAFE  scan  SkillSpector static scan
+threejs-fundamentals  1d56debaddca1f27  CAUTION  scan  SkillSpector static scan
 threejs-geometry  aa40db0287830f99  SAFE  scan  SkillSpector static scan
+threejs-interaction  71c755d86d986716  SAFE  scan  SkillSpector static scan
 threejs-lighting  f1c42a01c05b0a1a  SAFE  scan  SkillSpector static scan
+threejs-loaders  8946ea8307bf12ab  CAUTION  scan  SkillSpector static scan
 threejs-materials  e3feaa2cb8826bd8  SAFE  scan  SkillSpector static scan
+threejs-performance  3fbcb6297b65b715  CAUTION  scan  SkillSpector static scan
+threejs-postprocessing  12959acf48b961b2  SAFE  scan  SkillSpector static scan
+threejs-react-three-fiber  47308f3d88b28e5a  CAUTION  scan  SkillSpector static scan
+threejs-shaders  d821b932a8964dad  SAFE  scan  SkillSpector static scan
 threejs-skills  1d46c1e0fe949a24  SAFE  scan  SkillSpector static scan
 threejs-textures  fbc26cd7f9bc6a00  SAFE  scan  SkillSpector static scan
-timeline-report  94e36097f13aaf09  SAFE  scan  SkillSpector static scan
+timeline-report  43d8ddd622d4c065  SAFE  scan  SkillSpector static scan
+ue5-interactive-archviz-app  7cf453b9c1ff748c  CAUTION  scan  SkillSpector static scan
+ue5-mcp  1bb6e530b028f5a1  SAFE  scan  SkillSpector static scan
 ui-ux-pro-max  ac5e90c15aeef7d8  CAUTION  review  Design data CSVs plus a font-catalog refresh script that needs GOOGLE_FONTS_API_KEY; hits are CSV text
 ui-visual-composition  1be8596d7db53f8f  SAFE  scan  SkillSpector static scan
-using-git-worktrees  4f964b8b97c360e8  SAFE  scan  SkillSpector static scan
-using-superpowers  7ef04f44ad0b2677  CAUTION  scan  SkillSpector static scan
+unreal-5-9  21a28de9edb1a984  CAUTION  review  Reviewed: uemcp.py posts only to the local editor MCP URL (UE_MCP_URL, default 127.0.0.1:8000); ue_relaunch.sh rm -rf limited to the project's Saved/Autosaves and Binaries/Mac (macOS). Approved by Fahim 10 Dec 2026.
+unreal-archviz-skill-map  82ab72be73d99006  SAFE  scan  SkillSpector static scan
+unreal-behavior-trees  e6ca6decdc0e96ea  SAFE  scan  SkillSpector static scan
+unreal-blueprints  bc35c4501e59fa85  SAFE  scan  SkillSpector static scan
+unreal-cpp-gameplay  20bcfce4d495c1cf  SAFE  scan  SkillSpector static scan
+unreal-enhanced-input  2457a7a448b3c978  SAFE  scan  SkillSpector static scan
+unreal-niagara  4180bc56ca4945f7  SAFE  scan  SkillSpector static scan
+unreal-packaging  57aa58c7c849bdfd  SAFE  scan  SkillSpector static scan
+using-git-worktrees  4bdf014c762f50bf  SAFE  scan  SkillSpector static scan
+using-superpowers  2721b676d8f22ba6  CAUTION  scan  SkillSpector static scan
 ux-usability-foundations  34c40a2c90706ce4  SAFE  scan  SkillSpector static scan
 ux-writing-content-design  27c5c64c4dfad139  CAUTION  scan  SkillSpector static scan
 verification-before-completion  2e5c5f8225aa6e3e  SAFE  scan  SkillSpector static scan
 voxel-art  522af36bf3eee199  SAFE  scan  SkillSpector static scan
+web-3d-interactive-archviz  dfc02114298dc271  SAFE  scan  SkillSpector static scan
 wireframe-to-3d  7d83474d0c19b43e  CAUTION  scan  SkillSpector static scan
 woo-agent-storefront  aab576f748463ce5  SAFE  scan  SkillSpector static scan
 woo-catalog-perfection  2d13f2cadf3503b8  SAFE  scan  SkillSpector static scan
